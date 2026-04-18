@@ -1,0 +1,202 @@
+variables:
+    IMAGE_NAME: $CI_REGISTRY_IMAGE
+    IMAGE_TAG: $CI_PIPELINE_IID
+    SERVER_IP: 18.193.105.204
+    SERVER_USER: ubuntu
+
+stages:
+    # - cache
+    - test
+    - build
+    - deploy
+    - deploy-test
+
+# create_cache:
+#     stage: cache
+#     image: node:18-bullseye
+#     script:
+#         - npm install
+#     cache: 
+#         key: "$CI_COMMIT_REF_SLUG"
+#         paths:
+#             - node_modules/
+#         policy: push
+        
+npm_test:
+    image: node:18-bullseye
+    stage: test
+    # cache: 
+    #     key: "$CI_COMMIT_REF_SLUG"
+    #     paths:
+    #         - node_modules/
+    #     policy: pull
+    before_script:
+        - npm install
+    script:    
+        - npm run test
+    allow_failure: true
+
+    
+
+# Static Application Security Tests (SAST)
+
+gitleaks:
+  stage: test
+  image:
+    name: zricethezav/gitleaks
+    entrypoint: [""]
+  script:
+    - gitleaks detect --verbose --source .
+  allow_failure: true
+
+
+njsscan:
+  stage: test
+  image: python:3.12-slim
+  before_script:
+    - pip3 install --upgrade njsscan
+  script:
+    - njsscan --exit-warning .
+
+semgrep:
+  stage: test
+  image: returntocorp/semgrep
+  variables:
+    SEMGREP_RULES: p/javascript
+  script:
+    - semgrep ci
+  allow_failure: true
+
+
+# Software Composition Analysis (SCA) Test
+# This SCA test with retire.js is used for checking vulnerabilities in 3rd party dependencies
+
+retire:
+  stage: test
+  image: node:18-bullseye
+  # cache: 
+  #     key: "$CI_COMMIT_REF_SLUG"
+  #     paths:
+  #         - node_modules/
+  #     policy: pull
+  before_script:
+    - npm install -g retire 
+  script:
+    - retire --path .
+ 
+# pull env file from the S3 bucket
+
+build_env:
+  stage: build
+  id_tokens:
+    GITLAB_OIDC_TOKEN:
+      aud: https://gitlab.com
+  image:
+    name: amazon/aws-cli:2.28.0
+    entrypoint: [""]
+  before_script:
+    - aws --version
+    - yum install -y openssh-clients
+    - >
+      export $(printf "AWS_ACCESS_KEY_ID=%s AWS_SECRET_ACCESS_KEY=%s AWS_SESSION_TOKEN=%s"
+      $(aws sts assume-role-with-web-identity
+      --role-arn ${ROLE_ARN}
+      --role-session-name "GitLabRunner-${CI_PROJECT_ID}-${CI_PIPELINE_ID}"
+      --web-identity-token ${GITLAB_OIDC_TOKEN}
+      --duration-seconds 3600
+      --query 'Credentials.[AccessKeyId,SecretAccessKey,SessionToken]'
+      --output text))
+    - aws sts get-caller-identity
+    - aws s3 cp s3://infra-bucket-pinocchio/.env .env
+    - echo "" >> .env
+    - echo "CI_PIPELINE_IID=$CI_PIPELINE_IID" >> .env
+    - eval $(ssh-agent -s)
+    - chmod 400 "$SSH_PRIVATE_KEY"
+    - ssh-add "$SSH_PRIVATE_KEY"
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - ssh-keyscan -H "$SERVER_IP" >> ~/.ssh/known_hosts
+  script:
+    - scp .env $SERVER_USER@$SERVER_IP:/home/$SERVER_USER/
+  artifacts:
+    paths:
+      - .env
+    expire_in: 1h
+
+# Docker Image building
+
+build_image:
+  stage: build
+  needs: ["build_env"]
+  image: docker:24
+  services:
+    - docker:24-dind
+  before_script:
+    - docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY
+    - set -a
+    - . .env
+    - set +a
+  script:
+    - |
+      docker build \
+        --build-arg NEXTAUTH_SECRET="${NEXTAUTH_SECRET}" \
+        --build-arg NEXT_PUBLIC_API_URL="${NEXT_PUBLIC_API_URL}" \
+        --build-arg FRONTEND_APP_PORT="${FRONTEND_APP_PORT}" \
+        -t "$IMAGE_NAME:$IMAGE_TAG" -t "$IMAGE_NAME:latest" .
+    - docker push $IMAGE_NAME:$IMAGE_TAG
+    - docker push $IMAGE_NAME:latest
+
+# Docker Image Scanning
+
+trivy:
+  stage: build
+  needs: ["build_image"]
+  image: docker:24
+  services:
+    - docker:24-dind
+  before_script:
+    - apk add --no-cache curl
+    - curl -sfL https://raw.githubusercontent.com/aquasecurity/trivy/main/contrib/install.sh | sh -s -- -b /usr/local/bin
+    - docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY
+  script:
+    - docker pull $IMAGE_NAME:$IMAGE_TAG
+    - trivy image --severity HIGH,CRITICAL --exit-code 1 $IMAGE_NAME:$IMAGE_TAG
+  allow_failure: true
+
+# Deploy frontend app to test environment
+
+# deploy_test:
+#   stage: deploy
+#   image: debian:bullseye-slim
+#   before_script:
+#     - apt update -y && apt install -y openssh-client
+#     - eval $(ssh-agent -s)
+#     - chmod 400 "$SSH_PRIVATE_KEY"
+#     - ssh-add "$SSH_PRIVATE_KEY"
+#     - mkdir -p ~/.ssh
+#     - chmod 700 ~/.ssh
+#     - ssh-keyscan -H "$SERVER_IP" >> ~/.ssh/known_hosts
+#   script:
+#     - ssh -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP "docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY"
+#     - ssh -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP "docker pull $IMAGE_NAME:latest"
+#     - ssh -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP "docker stop pinocchio || true && docker rm pinocchio || true"
+#     - ssh -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP "docker run -d --name pinocchio -p 8082:3000 $IMAGE_NAME:latest"
+
+# Dynamic Application Security Test (DAST)
+
+zap_baseline:
+  stage: deploy-test
+  needs: ["deploy_test"]
+  image: ghcr.io/zaproxy/zaproxy:stable
+  variables:
+    ZAP_TARGET: "http://$SERVER_IP:8082"
+  before_script:
+    - mkdir -p /zap/wrk
+  script:
+    - zap-baseline.py -t $ZAP_TARGET -g gen.conf -I -x baseline.xml
+    - cp /zap/wrk/baseline.xml baseline.xml
+  artifacts:
+    when: always
+    paths:
+      - baseline.xml
+  allow_failure: true

@@ -1,0 +1,111 @@
+/* Restaurant reservation page styles */
+
+.bg-restaurant-header {
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+/* Fallback if pizza image is not available */
+.bg-restaurant-header-fallback {
+    background: linear-gradient(
+        135deg,
+        #8b4513 0%,
+        #a0522d 50%,
+        #8b4513 100%
+    ) !important;
+}
+
+/* Text shadows for header */
+.text-shadow-lg {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8), 0 0 10px rgba(0, 0, 0, 0.3) !important;
+}
+
+.text-shadow-md {
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7), 0 0 8px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Form input hover effects */
+.reservation-input:hover {
+    border-color: #8b4513 !important;
+    box-shadow: 0 0 0 1px #8b4513 !important;
+}
+
+/* Button hover animations */
+.reservation-button-hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 10px 25px rgba(139, 69, 19, 0.3) !important;
+}
+
+/* Enhanced input focus styles */
+input:focus,
+select:focus,
+textarea:focus,
+button:focus {
+    outline: none !important;
+    border-color: #8b4513 !important;
+    box-shadow: 0 0 0 3px rgba(139, 69, 19, 0.1) !important;
+}
+
+/* Improved form field spacing */
+.form-field {
+    margin-bottom: 2rem !important;
+}
+
+/* Enhanced card styling */
+.reservation-card {
+    background: white !important;
+    border-radius: 1rem !important;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+    padding: 3rem !important;
+}
+
+/* Custom scrollbar for time selection */
+.time-selection-scrollbar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.time-selection-scrollbar::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+.time-selection-scrollbar::-webkit-scrollbar-thumb {
+    background: #8b4513;
+    border-radius: 3px;
+}
+
+.time-selection-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #7a3a0f;
+}
+
+/* Reservation form animations */
+.reservation-form-enter {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.reservation-form-enter-active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 300ms ease-in-out, transform 300ms ease-in-out;
+}
+
+/* Loading spinner for time selection */
+.time-selection-spinner {
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #8b4513;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}

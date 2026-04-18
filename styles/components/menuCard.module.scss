@@ -1,0 +1,23 @@
+// Menu Card Animation
+.menu-card {
+    opacity: 0;
+    animation: fadeSlideUp 0.5s ease-out forwards;
+}
+
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+// Animation delays for each card (0-9)
+@for $i from 0 through 9 {
+    .menu-card-delay-#{$i} {
+        animation-delay: #{$i * 100}ms;
+    }
+}

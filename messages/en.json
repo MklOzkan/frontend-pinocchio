@@ -1,0 +1,1481 @@
+{
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "login": "Login",
+    "googleLoginSuccessful": "Google login successful!",
+    "register": "Register",
+    "logout": "Logout",
+    "profile": "Profile",
+    "settings": "Settings",
+    "orders": "Orders",
+    "help": "Help",
+    "hello": "Hello",
+    "cancel": "Cancel",
+    "saveChanges": "Save Changes",
+    "changePassword": "Change Password",
+    "updateProfile": "Update Profile",
+    "deleteAccount": "Delete Account",
+    "forgotPassword": "Forgot Password",
+    "resetPassword": "Reset Password",
+    "emailVerification": "Email Verification",
+    "emailVerified": "Email Verified",
+    "emailNotVerified": "Email Not Verified",
+    "emailVerificationSent": "A verification email has been sent to your email address.",
+    "passwordChanged": "Password changed successfully.",
+    "profileUpdated": "Profile updated successfully.",
+    "accountDeleted": "Account deleted successfully.",
+    "accountDeletionConfirmation": "Are you sure you want to delete your account? This action is irreversible.",
+    "passwordResetLinkSent": "A password reset link has been sent to your email address.",
+    "passwordResetSuccess": "Password reset successfully. You can now log in with your new password.",
+    "invalidCredentials": "Invalid credentials. Please try again.",
+    "emailAlreadyExists": "An account with this email address already exists.",
+    "emailNotFound": "No account found with this email address.",
+    "passwordMismatch": "Passwords do not match.",
+    "passwordStrength": "Password strength must be at least medium.",
+    "accountCreated": "Account created successfully. Please check your email to activate your account.",
+    "accountActivated": "Account activated successfully. You can now log in.",
+    "accountDeactivated": "Account deactivated successfully. You can reactivate it at any time.",
+    "accountReactivated": "Account reactivated successfully. You can now log in.",
+    "sessionExpired": "Your session has expired. Please log in again.",
+    "sessionInvalid": "Invalid session. Please log in again.",
+    "address": "Address",
+    "city": "City",
+    "state": "State",
+    "zipCode": "Zip Code",
+    "country": "Country",
+    "phone": "Phone",
+    "phoneNumber": "Phone Number",
+    "language": "Language",
+    "theme": "Theme",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode",
+    "notifications": "Notifications",
+    "notificationSettings": "Notification Settings",
+    "emailNotifications": "Email Notifications",
+    "orderHistory": "Order History",
+    "orderDetails": "Order Details",
+    "orderStatus": "Order Status",
+    "orderDate": "Order Date",
+    "orderTotal": "Order Total",
+    "orderTracking": "Order Tracking",
+    "orderCancelled": "Order Cancelled",
+    "welcome": "Welcome",
+    "welcomeMessage": "Welcome to our application! Please log in or register to continue.",
+    "termsOfService": "Terms of Service",
+    "privacyPolicy": "Privacy Policy",
+    "contactUs": "Contact Us",
+    "support": "Support",
+    "feedback": "Feedback",
+    "search": "Search",
+    "searchPlaceholder": "Search for products, categories, or brands...",
+    "viewCart": "View Cart",
+    "checkout": "Checkout",
+    "orderConfirmation": "Order Confirmation",
+    "thankYouForYourOrder": "Thank you for your order!",
+    "orderSummary": "Order Summary",
+    "continueShopping": "Continue Shopping",
+    "noResultsFound": "No results found.",
+    "loading": "Loading",
+    "error": "Error",
+    "warning": "Warning",
+    "info": "Info",
+    "backToHome": "Back to Home",
+    "profilePicture": "Profile Picture",
+    "uploadPicture": "Upload Picture",
+    "changeLanguage": "Change Language",
+    "changeTheme": "Change Theme",
+    "darkModeEnabled": "Dark mode enabled.",
+    "darkModeDisabled": "Dark mode disabled.",
+    "lightModeEnabled": "Light mode enabled.",
+    "lightModeDisabled": "Light mode disabled.",
+    "notificationEnabled": "Notification enabled.",
+    "notificationDisabled": "Notification disabled.",
+    "emailNotificationEnabled": "Email notification enabled.",
+    "emailNotificationDisabled": "Email notification disabled.",
+    "orderProcessing": "Order Processing",
+    "orderShipped": "Order Shipped",
+    "orderDelivered": "Order Delivered",
+    "orderReturned": "Order Returned",
+    "orderExchange": "Order Exchange",
+    "orderSupport": "Order Support",
+    "price": "Price",
+    "quantity": "Quantity",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "shipping": "Shipping",
+    "shippingAddress": "Shipping Address",
+    "billingAddress": "Billing Address",
+    "paymentMethod": "Payment Method",
+    "creditCard": "Credit Card",
+    "debitCard": "Debit Card",
+    "paypal": "PayPal",
+    "bankTransfer": "Bank Transfer",
+    "paymentStatus": "Payment Status",
+    "paymentSuccessful": "Payment Successful",
+    "paymentFailed": "Payment Failed",
+    "paymentPending": "Payment Pending",
+    "paymentRefunded": "Payment Refunded",
+    "paymentProcessing": "Payment Processing",
+    "paymentCancelled": "Payment Cancelled",
+    "cart": "Cart",
+    "removeFromCart": "Remove from Cart",
+    "cartEmpty": "Your cart is empty.",
+    "cartTotal": "Cart Total",
+    "checkoutSuccess": "Checkout successful. Thank you for your order!",
+    "checkoutError": "An error occurred during checkout. Please try again.",
+    "wishlist": "Wishlist",
+    "addToWishlist": "Add to Wishlist",
+    "removeFromWishlist": "Remove from Wishlist",
+    "wishlistEmpty": "Your wishlist is empty.",
+    "wishlistSuccess": "Item added to your wishlist.",
+    "wishlistError": "An error occurred while adding to wishlist. Please try again.",
+    "searchResults": "Search Results",
+    "searchNoResults": "No results found for your search.",
+    "accountSettings": "Account Settings",
+    "notificationPreferences": "Notification Preferences",
+    "privacySettings": "Privacy Settings",
+    "securitySettings": "Security Settings",
+    "languageSettings": "Language Settings",
+    "themeSettings": "Theme Settings",
+    "generalSettings": "General Settings",
+    "updateSettings": "Update Settings",
+    "settingsUpdated": "Settings updated successfully.",
+    "settingsUpdateError": "An error occurred while updating settings. Please try again.",
+    "deleteAccountConfirmation": "Are you sure you want to delete your account? This action cannot be undone.",
+    "accountDeletionError": "An error occurred while deleting your account. Please try again.",
+    "accountDeletionSuccess": "Your account has been deleted successfully.",
+    "accountReactivationSuccess": "Your account has been reactivated successfully.",
+    "accountReactivationError": "An error occurred while reactivating your account. Please try again.",
+    "accountDeactivationSuccess": "Your account has been deactivated successfully.",
+    "accountDeactivationError": "An error occurred while deactivating your account. Please try again.",
+    "orderHistoryEmpty": "You have no order history.",
+    "orderHistoryError": "An error occurred while fetching your order history. Please try again.",
+    "orderDetailsError": "An error occurred while fetching order details. Please try again.",
+    "orderStatusError": "An error occurred while fetching order status. Please try again.",
+    "orderTrackingError": "An error occurred while tracking your order. Please try again.",
+    "orderCancelledError": "An error occurred while cancelling your order. Please try again.",
+    "orderCompletedError": "An error occurred while completing your order. Please try again.",
+    "orderPendingError": "An error occurred while checking the status of your pending order. Please try again.",
+    "orderRefundedError": "An error occurred while processing your refund. Please try again.",
+    "orderProcessingError": "An error occurred while processing your order. Please try again.",
+    "orderShippedError": "An error occurred while shipping your order. Please try again.",
+    "orderDeliveredError": "An error occurred while delivering your order. Please try again.",
+    "orderReturnedError": "An error occurred while returning your order. Please try again.",
+    "orderExchangeError": "An error occurred while exchanging your order. Please try again.",
+    "orderSupportError": "An error occurred while contacting order support. Please try again.",
+    "orderSupportContact": "For order support, please contact us at",
+    "openingTimes": "Opening Times",
+    "restauranthours": "Restaurant Hours",
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday",
+    "contactForm": "Contact Form",
+    "contactFormDescription": "Please fill out the form below to contact us.",
+    "contactFormName": "Your Name",
+    "contactFormEmail": "Your Email",
+    "contactFormMessage": "Your Message",
+    "contactFormSubmit": "Submit",
+    "contactFormSuccess": "Your message has been sent successfully. We will get back to you soon.",
+    "contactFormError": "An error occurred while sending your message. Please try again later.",
+    "newsletterSubscription": "Newsletter Subscription",
+    "newsletterSubscribe": "Subscribe to our newsletter",
+    "newsletterSubscribed": "You have successfully subscribed to our newsletter.",
+    "newsletterSubscriptionError": "An error occurred while subscribing to the newsletter. Please try again.",
+    "newsletterUnsubscribe": "Unsubscribe from our newsletter",
+    "newsletterUnsubscribed": "You have successfully unsubscribed from our newsletter.",
+    "contact": "Contact",
+    "aboutUs": "About Us",
+    "termsAndConditions": "Terms and Conditions",
+    "faq": "FAQ",
+    "helpCenter": "Help Center",
+    "siteMap": "Site Map",
+    "feedbackForm": "Feedback Form",
+    "feedbackFormDescription": "We value your feedback. Please let us know how we can improve.",
+    "feedbackFormSuccess": "Thank you for your feedback! We appreciate your input.",
+    "feedbackFormError": "An error occurred while submitting your feedback. Please try again later.",
+    "error404": "404 Error - Page Not Found",
+    "error404Description": "The page you are looking for does not exist or has been moved.",
+    "error500": "500 Error - Internal Server Error",
+    "error500Description": "An unexpected error occurred on the server. Please try again later.",
+    "goBack": "Go Back",
+    "home": "Home",
+    "welcomeBack": "Welcome back, {{name}}!",
+    "newFeatures": "New Features",
+    "newFeaturesDescription": "Check out the latest features and improvements we've made to enhance your experience.",
+    "location": "Location",
+    "locationDescription": "Find us at our physical store or contact us for more information.",
+    "storeAddress": "Store Address",
+    "storePhone": "Store Phone",
+    "storeEmail": "Store Email",
+    "storeHours": "Store Hours",
+    "storeLocation": "Store Location",
+    "storeMap": "Store Map",
+    "storeDirections": "Get Directions",
+    "customerSupport": "Customer Support",
+    "customerSupportDescription": "Our customer support team is here to assist you with any questions or issues you may have.",
+    "customerSupportContact": "You can reach our customer support team at",
+    "common": {
+        "login": "Login",
+        "email": "Email",
+        "password": "Password"
+    },
+    "enterYourEmail": "Enter your email",
+    "enterYourPassword": "Enter your password",
+    "enterYourFirstName": "Enter your first name",
+    "enterYourLastName": "Enter your last name",
+    "enterYourConfirmPassword": "Confirm your password",
+    "enterYourAddress": "Enter your address",
+    "enterYourCity": "Enter your city",
+    "enterYourState": "Enter your state",
+    "enterYourZipCode": "Enter your zip code",
+    "enterYourCountry": "Enter your country",
+    "enterYourPhoneNumber": "Enter your phone number",
+    "enterYourProfilePicture": "Upload your profile picture",
+    "enterYourMessage": "Enter your message",
+    "enterYourFeedback": "Enter your feedback",
+    "enterYourSearchQuery": "Enter your search query",
+    "loginButton": "Log In",
+    "registerButton": "Register",
+    "logoutButton": "Log Out",
+    "profileButton": "Profile",
+    "settingsButton": "Settings",
+    "changePasswordButton": "Change Password",
+    "updateProfileButton": "Update Profile",
+    "deleteAccountButton": "Delete Account",
+    "forgotPasswordButton": "Forgot Password",
+    "resetPasswordButton": "Reset Password",
+    "emailVerificationButton": "Verify Email",
+    "emailVerifiedButton": "Email Verified",
+    "emailNotVerifiedButton": "Email Not Verified",
+    "emailVerificationSentButton": "Verification Email Sent",
+    "passwordChangedButton": "Password Changed",
+    "profileUpdatedButton": "Profile Updated",
+    "accountDeletedButton": "Account Deleted",
+    "accountDeletionConfirmationButton": "Confirm Account Deletion",
+    "rememberMe": "Remember Me",
+    "forgotPasswordLink": "Forgot Password?",
+    "createAccount": "Create an Account",
+    "alreadyHaveAccount": "Already have an account? Log in",
+    "resetPasswordLink": "Reset Password",
+    "sendResetLink": "Send Reset Link",
+    "resetPasswordSuccess": "Your password has been reset successfully. You can now log in with your new password.",
+    "resetPasswordError": "An error occurred while resetting your password. Please try again.",
+    "accountActivation": "Account Activation",
+    "accountActivationDescription": "Please activate your account by clicking the link in the activation email we sent you.",
+    "accountActivationSuccess": "Your account has been activated successfully. You can now log in.",
+    "accountActivationError": "An error occurred while activating your account. Please try again.",
+    "unauthorized": {
+        "title": "Unauthorized Access",
+        "description": "You do not have permission to access this page. Please log in or contact support if you believe this is an error.",
+        "goToLogin": "Go to Login"
+    },
+    "notFound": {
+        "title": "Page Not Found",
+        "message": "The requested page could not be found. Please check the URL or go back to the homepage.",
+        "goToHome": "Go to Homepage"
+    },
+    "chart": "Chart",
+    "addToChart": "Add to Cart",
+    "removeFromChart": "Remove from Cart",
+    "chartEmpty": "Your cart is empty.",
+    "chartTotal": "Cart Total",
+    "reservation": "Reservation",
+    "makeReservation": "Make a Reservation",
+    "reservationSuccess": "Your reservation has been made successfully.",
+    "reservationError": "An error occurred while making your reservation. Please try again.",
+    "reservationDetails": "Reservation Details",
+    "reservationDate": "Reservation Date",
+    "reservationTime": "Reservation Time",
+    "reservationGuests": "Number of Guests",
+    "reservationConfirmation": "Reservation Confirmation",
+    "reservationCancellation": "Reservation Cancellation",
+    "reservationCancellationSuccess": "Your reservation has been cancelled successfully.",
+    "selectStartTime": "Select Start Time",
+    "selectEndTime": "Select End Time",
+    "selectTime": "Select Time",
+    "guest": "Guest",
+    "guests": "Guests",
+    "specialRequests": "Special Requests",
+    "specialRequestsPlaceholder": "Any special requests or dietary requirements?",
+    "submitting": "Submitting...",
+    "close": "Close",
+    "errorLoadingTimes": "Error loading available times",
+    "noAvailableTimes": "No available times for this date",
+    "LOGIN": "LOGIN",
+    "REGISTER": "REGISTER",
+    "FORGOT_PASSWORD": "FORGOT PASSWORD",
+    "RESET_PASSWORD": "RESET PASSWORD",
+    "CHANGE_PASSWORD": "CHANGE PASSWORD",
+    "UPDATE_PROFILE": "UPDATE PROFILE",
+    "DELETE_ACCOUNT": "DELETE ACCOUNT",
+    "ACCOUNT_SETTINGS": "ACCOUNT SETTINGS",
+    "SECURITY_SETTINGS": "SECURITY SETTINGS",
+    "or": "OR",
+    "loginWithKeycloak": "Login with Keycloak",
+    "loginWithGoogle": "Login with Google",
+    "loginWithApple": "Login with Apple",
+    "invalidEmailOrPassword": "Invalid email or password.",
+    "emailRequired": "Email is required.",
+    "passwordRequired": "Password is required.",
+    "firstNameRequired": "First name is required.",
+    "lastNameRequired": "Last name is required.",
+    "confirmPasswordRequired": "Confirm password is required.",
+    "passwordsDoNotMatch": "Passwords do not match.",
+    "emailInvalid": "Email is invalid.",
+    "passwordTooShort": "Password must be at least 8 characters long.",
+    "passwordStrengthWeak": "Password strength is weak.",
+    "passwordStrengthMedium": "Password strength is medium.",
+    "passwordStrengthStrong": "Password strength is strong.",
+    "fetchFailed": "Failed to fetch data. Please try again later.",
+    "menu": "Menu",
+    "gallery": "Gallery",
+    "about": "About Us",
+    "appleLoginFailed": "Apple login failed. Please try again later. Please try again later. Or use another login method.",
+    "googleLoginFailed": "Google login failed. Please try again later. Or use another login method.",
+    "keycloakLoginFailed": "Keycloak login failed. Please try again later. Or use another login method.",
+    "Login failed": "Login failed",
+    "loginSuccessful": "Login Successful!",
+    "welcomeBackMessage": "Welcome back! You have been successfully logged in.",
+    "ssoLoginFailed": "SSO login failed. Please try again.",
+    "preparingWelcomeMessage": "Preparing your welcome message",
+    "NotFound": {
+        "title": "Page Not Found",
+        "message": "The page you are looking for does not exist or has been moved.",
+        "goToHome": "Click here to return to the homepage."
+    },
+    "closed": "Closed",
+    "open": "Open",
+    "openNow": "Open Now",
+    "closedNow": "Closed Now",
+    "invalidemailorpassword": "Invalid email or password.",
+    "registerPage": {
+        "validation": {
+            "gender": {
+                "required": "Gender is required"
+            },
+            "firstName": {
+                "required": "First name is required"
+            },
+            "lastName": {
+                "required": "Last name is required"
+            },
+            "phone": {
+                "format": "Phone number must be 10 digits"
+            },
+            "email": {
+                "invalid": "Invalid email address",
+                "required": "Email is required"
+            },
+            "password": {
+                "minLength": "Minimum 8 characters",
+                "required": "Password is required",
+                "requirements": "Password must contain uppercase, lowercase, number, and special character"
+            },
+            "confirmPassword": {
+                "required": "Password confirmation is required",
+                "mismatch": "Passwords must match"
+            },
+            "zip": {
+                "required": "ZIP code is required"
+            },
+            "city": {
+                "required": "City is required"
+            },
+            "houseNumber": {
+                "required": "House number is required"
+            },
+            "agreement": {
+                "required": "Terms and conditions must be accepted"
+            }
+        },
+        "passwordStrength": {
+            "label": "Password strength",
+            "none": "None",
+            "weak": "Weak",
+            "medium": "Medium",
+            "strong": "Strong"
+        },
+        "form": {
+            "title": "create a Pinocchio Account",
+            "subtitle": "to be able to register, please fill in the form below",
+            "Male": "Male",
+            "Female": "Female",
+            "Other": "Other",
+            "firstName": "First Name",
+            "lastName": "Last Name",
+            "email": "Email",
+            "password": "Password",
+            "confirmPassword": "Confirm Password",
+            "phone": "Phone Number",
+            "zip": "ZIP Code",
+            "city": "City",
+            "houseNumber": "House Number",
+            "agreement": "I agree to the terms and conditions",
+            "registerButton": "Register Now",
+            "alreadyHaveAccount": "Already have an account?",
+            "loginButton": "Log In"
+        }
+    },
+    "resetPasswordPage": {
+        "title": "Reset Your Password",
+        "subtitle": "Enter your new password for",
+        "fields": {
+            "password": {
+                "label": "New Password",
+                "placeholder": "Enter your new password"
+            },
+            "confirmPassword": {
+                "label": "Confirm Password",
+                "placeholder": "Confirm your new password"
+            }
+        },
+        "passwordStrength": {
+            "label": "Password strength",
+            "none": "None",
+            "weak": "Weak",
+            "medium": "Medium",
+            "strong": "Strong"
+        },
+        "submitButton": "Reset Password",
+        "submitting": "Resetting password...",
+        "securityInfo": {
+            "title": "Security Notice",
+            "description": "After resetting your password, you'll be automatically logged out from all devices for security purposes."
+        },
+        "validation": {
+            "password": {
+                "minLength": "Password must be at least 8 characters long",
+                "required": "Password is required",
+                "requirements": "Password must contain uppercase, lowercase, number, and special character"
+            },
+            "confirmPassword": {
+                "mismatch": "Passwords do not match",
+                "required": "Password confirmation is required"
+            }
+        }
+    },
+    "forgotPasswordPage": {
+        "title": "Forgot Password?",
+        "subtitle": "Enter your email address and we'll send you a link to reset your password.",
+        "successTitle": "Email Sent!",
+        "successMessage": "We've sent a password reset link to {email}. Please check your inbox and follow the instructions.",
+        "fields": {
+            "email": {
+                "label": "Email Address",
+                "placeholder": "Enter your email address"
+            }
+        },
+        "submitButton": "Send Reset Link",
+        "sending": "Sending...",
+        "closeButton": "Close",
+        "backToLogin": "← Back to Login",
+        "securityInfo": "If you don't receive an email within a few minutes, please check your spam folder or try again.",
+        "sendResetLink": "Send Reset Link",
+        "noUserFoundWithEmail": "No user found with this email address."
+    },
+    "validation": {
+        "email": {
+            "invalid": "Invalid email address",
+            "required": "Email is required"
+        }
+    },
+    "logoutsuccessful": "Logout successful",
+    "dontHaveAnAccount": "Don't have an account?",
+    "registerNow": "Register Now",
+    "errors": {
+        "invalidemailorpassword": "Invalid email or password.",
+        "emailnotverified": "Your email is not verified. Please check your inbox for the verification email.",
+        "default": "An error occurred. Please try again.",
+        "network": "Network error. Please check your connection.",
+        "notFound": "Resource not found.",
+        "unauthorized": "You are not authorized to perform this action.",
+        "noUserFoundWithEmail": "No user found with this email address."
+    },
+    "success": {
+        "default": "Operation completed successfully.",
+        "login": "Login successful.",
+        "logout": "Logout successful.",
+        "register": "Registration successful. Please check your email to activate your account.",
+        "passwordReset": "Password reset link sent to your email.",
+        "profileUpdate": "Profile updated successfully.",
+        "accountDeletion": "Account deleted successfully.",
+        "logoutSuccessful": "You have been successfully logged out."
+    },
+    "homePage": {
+        "entrance": {
+            "title": "Discover the Authentic Italian Flavor",
+            "description": "Crispy pizzas from the wood-fired oven, fresh pasta, and traditional recipes bring Italy directly to your plate.",
+            "nowReserve": "Now Reserve",
+            "onlineOrder": "Online Order"
+        },
+        "categories": {
+            "products": "Products",
+            "Pizza": "Pizza",
+            "Pasta": "Pasta",
+            "Desserts": "Desserts",
+            "Salads": "Salads",
+            "Sauces": "Sauces",
+            "Drinks": "Drinks"
+        }
+    },
+    "userMenu": {
+        "title": "User Menu",
+        "profile": "Profile",
+        "basket": "Shopping Basket",
+        "orders": "Orders",
+        "reservations": "Reservations",
+        "messages": "My Messages",
+        "favorites": "Favorites",
+        "trackingOrder": "Track Order",
+        "address": "Address",
+        "changePassword": "Change Password",
+        "help": "Help",
+        "contact": "Contact & Support",
+        "deliveryZones": "Delivery Zones",
+        "privacyPolicy": "Privacy Policy",
+        "aboutUs": "About Us"
+    },
+    "deleteAccountMessage": "Are you sure you want to delete your account? This action cannot be undone. All your data will be permanently removed.",
+    "productCard": {
+        "allergens": "Allergens",
+        "noAllergens": "No allergens present.",
+        "ingredients": "Ingredients",
+        "loginRequiredForFavorites": "You need to be logged in to add favorites"
+    },
+    "addToCart": {
+        "cart": "Shopping Basket",
+        "delivery": "Delivery",
+        "pickup": "Pickup",
+        "dineIn": "Dine In",
+        "addNote": "Add a note",
+        "notePlaceholder": "E.g., extra cheese, no onions",
+        "noteAdded": "Note added",
+        "noteAddError": "Failed to add note. Please try again.",
+        "save": "Save",
+        "cancel": "Cancel",
+        "selectMaterials": "Select Additional Ingredients",
+        "quantity": "Quantity",
+        "subtotal": "Subtotal",
+        "total": "Total",
+        "addToBasketButton": "Add to Basket",
+        "adding": "Adding...",
+        "added": "Product added to basket!",
+        "error": "An error occurred while adding the product to the basket. Please try again.",
+        "fillBasket": "Start adding delicious items!",
+        "emptyBasket": "Your basket is empty.",
+        "removeItem": "Remove Item",
+        "clearBasket": "Clear Basket",
+        "checkout": "Proceed to Checkout",
+        "ingredients": "Ingredients",
+        "description": "Description",
+        "extras": "Extras",
+        "yourExtras": "Your Extras",
+        "optional": "Optional",
+        "selectFromIngredients": "Select your extras from {count} ingredients:",
+        "with": "with",
+        "extra": "extra",
+        "close": "Close"
+    },
+    "addressForm": {
+        "title": "Address Form",
+        "addressName": "Address Name",
+        "streetName": "Street Name",
+        "buildingNumber": "Building Number",
+        "apartmentNumber": "Apartment Number",
+        "postalCode": "Postal Code",
+        "localityName": "City",
+        "countryName": "Country",
+        "saveAddress": "Save Address",
+        "saving": "Saving...",
+        "addressSaved": "Address saved successfully!",
+        "addressSaveError": "Failed to save address. Please try again.",
+        "editAddress": "Edit Address",
+        "deleteAddress": "Delete Address",
+        "addressDeleted": "Address deleted successfully!",
+        "addressDeleteError": "Failed to delete address. Please try again.",
+        "selectAddress": "Select Address",
+        "noAddresses": "No addresses found. Please add a new address.",
+        "setAsDefault": "Set as default",
+        "addAddress": "Add New Address",
+        "updateAddress": "Update Address",
+        "adding": "Adding Address...",
+        "updating": "Updating Address...",
+        "cancel": "Cancel",
+        "filterResults": "Filter results",
+        "loading": "Loading...",
+        "showMore": "Show more",
+        "loadMore": "Load more",
+        "noResults": "No results found",
+        "noBuildingNumbers": "No building numbers",
+        "noLocations": "No matching locations found",
+        "resetSelection": "Reset selection",
+        "validation": {
+            "streetName": {
+                "required": "Street name is required"
+            },
+            "buildingNumber": {
+                "required": "Building number is required"
+            },
+            "postalCode": {
+                "required": "Postal code is required",
+                "invalidPostalCode": "Invalid postal code"
+            },
+            "localityName": {
+                "required": "City is required"
+            },
+            "countryName": {
+                "required": "Country is required"
+            }
+        }
+    },
+    "EditOrSetAddress": {
+        "addNewAddressTitle": "Add New Address",
+        "editAddressTitle": "Edit Address",
+        "manageAddresses": "Manage Addresses",
+        "edit": "Edit",
+        "setAsDelivery": "Set as Delivery Address",
+        "delete": "Delete",
+        "defaultAddress": "Default Address",
+        "addNewAddress": "Add New Address",
+        "noAddresses": "No Addresses Found",
+        "pleaseAddNewAddress": "You have no saved addresses. Please add a new address to continue.",
+        "confirmDelete": "Delete Address?",
+        "confirmDeleteMessage": "Are you sure you want to delete this address? This action cannot be undone.",
+        "areYouSureToDelete": "Are you sure you want to delete this address?",
+        "yes": "Yes",
+        "no": "No",
+        "addressDeleted": "Address deleted successfully!",
+        "addressDeleteError": "Failed to delete address. Please try again.",
+        "newAddressError": "Failed to add new address. Please try again.",
+        "editAddressError": "Failed to edit address. Please try again.",
+        "newAddressIsAdded": "New address added successfully!",
+        "addressIsEdited": "Address edited successfully!",
+        "cancel": "Cancel"
+    },
+    "paymentPage": {
+        "orderType": "Order Type",
+        "delivery": "Delivery",
+        "pickup": "Pickup",
+        "dineIn": "Dine In",
+        "edit": "Edit",
+        "selectPaymentMethod": "Select Payment Method",
+        "pleaseSelectPaymentMethod": "Select a payment method",
+        "pleaseSelectAddressToProceed": "Please add an address to proceed.",
+        "errorLoadingPaymentMethods": "Error loading payment methods. Please try again.",
+        "deliveryTime": "Delivery Time",
+        "pickupTime": "Pickup Time",
+        "dineInTime": "Dine In Time",
+        "asSoonAsPossible": "As soon as possible",
+        "scheduleForLater": "Schedule for later",
+        "selectDate": "Select Date",
+        "selectStartTime": "Select Start Time",
+        "selectEndTime": "Select End Time",
+        "orderSummary": "Order Summary",
+        "showOrders": "Show Orders",
+        "subtotal": "Subtotal",
+        "tax": "Tax",
+        "deliveryFee": "Delivery Fee",
+        "campaignDiscount": "Campaign Discount",
+        "total": "Total",
+        "notForCourier": "Note for the courier",
+        "addNotesPlaceholder": "Any special requests or instructions?",
+        "completeOrder": "Complete Order",
+        "processingOrder": "Processing your order...",
+        "orderPlaced": "Order placed successfully!",
+        "orderPlaceError": "Failed to place order. Please try again.",
+        "pleaseSelectPaymentMethodToProceed": "Please select a payment method to proceed."
+    },
+    "DeliveryTimePicker": {
+        "notice": "Notice",
+        "mondayIsClosed": "Monday is closed.",
+        "selectAnotherDay": "Please select another day.",
+        "selectDate": "Select Date",
+        "hour": "Hour",
+        "minutes": "Minutes",
+        "save": "Save",
+        "saving": "Saving...",
+        "close": "Close",
+        "timeSaved": "Delivery time saved successfully!",
+        "timeSaveError": "Failed to save delivery time. Please try again.",
+        "invalidDate": "Invalid date selected. Please choose a valid date.",
+        "invalidTime": "Invalid time selected. Please choose a valid time.",
+        "openingHours": "Opening Times:",
+        "tuesdaySunday": "Tuesday - Sunday, 11:00 PM - 11:00 PM"
+    },
+    "AddressPage": {
+        "title": "My Addresses",
+        "addNewAddress": "Add New Address",
+        "noAddresses": "You don't have any saved addresses yet",
+        "noAddressesDescription": "Add an address to complete your orders faster",
+        "setAsDefault": "Set as Default",
+        "edit": "Edit",
+        "delete": "Delete",
+        "defaultAddress": "Default Address",
+        "addressName": "Address Name",
+        "streetName": "Street Name",
+        "houseNumber": "House Number",
+        "postalCode": "Postal Code",
+        "city": "City",
+        "note": "Note",
+        "optional": "(Optional)",
+        "save": "Save",
+        "saving": "Saving...",
+        "cancel": "Cancel",
+        "editAddress": "Edit Address",
+        "createAddress": "Create New Address",
+        "confirmDelete": "Delete Address?",
+        "confirmDeleteMessage": "Do you really want to delete this address? This action cannot be undone.",
+        "confirmSave": "Confirm Address",
+        "confirmSaveMessage": "Please review your address details:",
+        "confirmButton": "Confirm",
+        "cancelButton": "Cancel",
+        "deleteButton": "Delete",
+        "addressDeleted": "Address successfully deleted",
+        "addressCreated": "Address successfully created",
+        "addressUpdated": "Address successfully updated",
+        "errorDeleting": "Error deleting address",
+        "errorCreating": "Error creating address",
+        "errorUpdating": "Error updating address",
+        "required": "Required field",
+        "invalidPostalCode": "Invalid postal code",
+        "loadingAddress": "Loading address..."
+    },
+    "cookies": {
+        "banner": {
+            "title": "We use cookies",
+            "description": "We use cookies to improve your experience. By using our website, you agree to our cookie policy.",
+            "customize": "Customize settings",
+            "acceptAll": "Accept all",
+            "acceptNecessary": "Only necessary"
+        },
+        "settings": {
+            "title": "Cookie Settings",
+            "alwaysActive": "Always active",
+            "cancel": "Cancel",
+            "save": "Save",
+            "necessary": {
+                "title": "Necessary Cookies",
+                "description": "These cookies are essential for the basic functionality of the website."
+            },
+            "functional": {
+                "title": "Functional Cookies",
+                "description": "These cookies enable advanced features such as language selection and personalized content."
+            },
+            "analytics": {
+                "title": "Analytics Cookies",
+                "description": "These cookies help us understand how visitors interact with our website."
+            },
+            "marketing": {
+                "title": "Marketing Cookies",
+                "description": "These cookies are used to display advertisements that are relevant to you."
+            }
+        }
+    },
+    "greetingPage": {
+        "title1": "Ristorante Pizzeria",
+        "title2": "Pinocchio",
+        "description": "Discover authentic Italian taste. Crispy wood-fired pizzas, fresh pasta and traditional recipes bring Italy directly to your plate.",
+        "backgroundAlt": "Restaurant Background",
+        "locationButton": "Location",
+        "phoneButton": "Phone",
+        "cartButton": "Cart",
+        "login": "Login",
+        "register": "Register",
+        "reservation": "Reservation",
+        "order": "Order",
+        "menuButton": "Menu",
+        "timesButton": "Opening Hours",
+        "menuLinkButton": "Menu Card",
+        "menuText": "Menu",
+        "galleryText": "Gallery",
+        "menuTitle": "Contents",
+        "menuLink1": "Menu",
+        "menuLink2": "Gallery",
+        "menuLink3": "Order",
+        "menuLink4": "Reservation",
+        "menuLink5": "Contact",
+        "menuLink6": "About Us",
+        "menuLink7": "Privacy&Policy",
+        "menuLink8": "About Us",
+        "reservationText": "If you already have an account, you can proceed with logging in.",
+        "noAccountText": "If you don't have an account, you can register.",
+        "proceedWithoutLogin": "Proceed without Login"
+    },
+    "orderCompleted": {
+        "title": "Order Successfully Completed!",
+        "subtitle": "Thank you! Your order has been received. We will inform you as soon as it is ready.",
+        "orderNumber": "Order Number",
+        "date": "Date",
+        "deliveryType": "Delivery Type",
+        "estimatedTime": "Estimated Delivery Time",
+        "totalAmount": "Total Amount",
+        "delivery": "Delivery",
+        "pickup": "Pickup",
+        "continueShopping": "Continue Shopping",
+        "trackOrder": "Track Order"
+    },
+    "footer": {
+        "aboutUs": "About Us",
+        "contact": "Contact",
+        "termsAndConditions": "Terms and Conditions",
+        "privacyPolicy": "Privacy&Policy",
+        "faq": "FAQ",
+        "followUs": "Follow Us",
+        "openingTimes": "Opening Times",
+        "order": "Order"
+    },
+    "changePasswordPage": {
+        "title": "Change Password",
+        "setPasswordTitle": "Set Your Password",
+        "subtitle": "Enter your current password and a new password to update your account security.",
+        "fields": {
+            "currentPassword": {
+                "label": "Current Password",
+                "placeholder": "Enter your current password"
+            },
+            "newPassword": {
+                "label": "New Password",
+                "placeholder": "Enter your new password"
+            },
+            "confirmNewPassword": {
+                "label": "Confirm New Password",
+                "placeholder": "Confirm your new password"
+            }
+        },
+        "passwordStrength": {
+            "label": "Password strength",
+            "none": "None",
+            "weak": "Weak",
+            "medium": "Medium",
+            "strong": "Strong"
+        },
+        "submitButton": "Change Password",
+        "changing": "Changing password...",
+        "successMessage": "Your password has been changed successfully.",
+        "errorMessage": "An error occurred while changing your password. Please try again.",
+        "validation": {
+            "currentPassword": {
+                "required": "Current password is required"
+            },
+            "newPassword": {
+                "minLength": "New password must be at least 8 characters long",
+                "required": "New password is required",
+                "requirements": "New password must contain uppercase, lowercase, number, and special character"
+            },
+            "confirmNewPassword": {
+                "mismatch": "New passwords do not match",
+                "required": "Please confirm your new password"
+            }
+        }
+    },
+    "reservationCompleted": {
+        "title": "Reservation Successfully Completed!",
+        "subtitle": "Thank you! Your reservation has been received. We will inform you as soon as it is ready.",
+        "reservationNumber": "Reservation Number",
+        "date": "Date",
+        "time": "Time",
+        "continueShopping": "Continue Shopping",
+        "trackReservation": "Go to Reservations",
+        "name": "Name",
+        "lastName": "Last Name",
+        "fullName": "Full Name",
+        "email": "Email",
+        "phone": "Phone",
+        "guests": "Number of Guests",
+        "at": " at "
+    },
+    "myReservation": {
+        "title": "My Reservations",
+        "noReservations": "You have no reservations.",
+        "reservationDetails": "Reservation Details",
+        "reservationDate": "Reservation Date",
+        "reservationTime": "Reservation Time",
+        "reservationGuests": "Number of Guests",
+        "reservationStatus": "Reservation Status",
+        "cancelReservation": "Cancel Reservation",
+        "reservationCancelled": "Your reservation has been cancelled successfully.",
+        "reservationCancelError": "An error occurred while cancelling your reservation. Please try again."
+    },
+    "myReservations": {
+        "title": "My Reservations",
+        "newReservation": "New Reservation",
+        "to": "to",
+        "tabs": {
+            "all": "All",
+            "pending": "Pending",
+            "confirmed": "Confirmed",
+            "completed": "Completed",
+            "cancelled": "Cancelled"
+        },
+        "card": {
+            "restaurant": "Pinocchio Restaurant",
+            "persons": "Persons",
+            "table": "Table",
+            "edit": "Edit",
+            "cancel": "Cancel"
+        },
+        "status": {
+            "pending": "Pending",
+            "confirmed": "Confirmed",
+            "completed": "Completed",
+            "cancelled": "Cancelled"
+        },
+        "empty": {
+            "all": "You don't have any reservations yet.",
+            "pending": "No pending reservations.",
+            "confirmed": "No confirmed reservations.",
+            "completed": "No completed reservations.",
+            "cancelled": "No cancelled reservations.",
+            "default": "No reservations found."
+        },
+        "confirmCancel": "Are you sure you want to cancel this reservation?",
+        "cancelError": "Error cancelling reservation. Please try again.",
+        "loading": "Loading..."
+    },
+    "editReservation": {
+        "title": "Edit Reservation",
+        "reservationNumber": "Reservation Number",
+        "back": "Back",
+        "successMessage": "Reservation updated successfully!",
+        "errorMessage": "Error updating reservation.",
+        "saveChanges": "Save Changes",
+        "cancel": "Cancel",
+        "currentDetails": "Current Reservation Details",
+        "status": "Status",
+        "confirmed": "Confirmed",
+        "pending": "Pending",
+        "createdAt": "Created",
+        "table": "Table",
+        "loadingAuth": "Loading...",
+        "loadingReservation": "Loading reservation...",
+        "errorTitle": "Error",
+        "errorLoadingReservation": "Could not load reservation.",
+        "cannotEditTitle": "Cannot Edit",
+        "cannotEditMessage": "This reservation can no longer be edited because it has the status"
+    },
+    "galleryPage": {
+        "title": "Gallery",
+        "subtitle": "Our Moments",
+        "description": "A visual journey through our culinary artistry and ambiance",
+        "empty": "No images available",
+        "error": "Failed to load gallery",
+        "discover": "Discover",
+        "restaurantName": "La Piazza",
+        "loading": "Loading gallery..."
+    },
+    "menuPage": {
+        "subtitle": "Only the best",
+        "titleLine1": "Fresh Ingredients",
+        "titleLine2": "Delicious Dishes",
+        "loading": "Loading menus...",
+        "empty": "No menus available",
+        "error": "Failed to load menus",
+        "cards": {
+            "speisekarte": "Menu",
+            "mittagsmenu": "Lunch Menu",
+            "monatshits": "Monthly Specials",
+            "weinkarte": "Wine List",
+            "hausgemachtes": "Homemade Sauces",
+            "menu": "Menu"
+        }
+    },
+    "closedNotification": {
+        "closedTitle": "Currently Closed",
+        "closedMessage": "We are currently closed. Please check back later.",
+        "weeklyClosedTitle": "Closed Today",
+        "weeklyClosedMessage": "Today is {day}, our weekly closing day. Unfortunately, we cannot accept orders and reservations today.",
+        "specialClosedTitle": "Special Closing",
+        "specialClosedMessage": "We are closed today: {reason}. Unfortunately, we cannot accept orders and reservations.",
+        "specialEvent": "Special Event",
+        "breakTimeTitle": "Break Time",
+        "breakTimeMessage": "We are currently on a break. We will start accepting orders again at {time}.",
+        "outsideHoursTitle": "Outside Business Hours",
+        "outsideHoursMessage": "We are currently outside our business hours ({hours}). Orders and reservations are not available at this time.",
+        "outsideHoursCanReserveMessage": "We are currently outside our business hours ({hours}). However, you can still make a reservation.",
+        "orderCutoffTitle": "Order Deadline Approaching",
+        "orderCutoffMessage": "Orders cannot be placed after {time}. The kitchen is preparing for closing.",
+        "reservationStillAvailable": "Reservations are still available",
+        "reservationAvailableFrom": "Reservations available from {time}",
+        "close": "Close"
+    },
+    "timeSidebar": {
+        "days": {
+            "monday": "Monday",
+            "tuesday": "Tuesday",
+            "wednesday": "Wednesday",
+            "thursday": "Thursday",
+            "friday": "Friday",
+            "saturday": "Saturday",
+            "sunday": "Sunday"
+        },
+        "closed": "Closed",
+        "open": "Open",
+        "break": "Break",
+        "orderCutoff": "Order Cutoff",
+        "note": "Note",
+        "message1": "Kitchen closes 1 hour before closing time. Last orders accepted until 22:00",
+        "forReservationCall": "For reservations call us at: ",
+        "orReserveOnline": "or reserve online",
+        "restauranthours": "Restaurant Hours",
+        "openingTimes": "Opening Hours",
+        "location&contact": "Location & Contact",
+        "findUs": "Find Us",
+        "callUs": "Call Us",
+        "emailUs": "Email Us",
+        "schweiz": "Switzerland",
+        "contactInfo": "Contact Information",
+        "noInfoAvailable": "No contact information available"
+    },
+    "myOrders": {
+        "activeOrders": "Active Orders",
+        "oldOrders": "Old Orders",
+        "orderNumber": "Order No.",
+        "date": "Date",
+        "status": "Status",
+        "estimatedTime": "Est. Time",
+        "amount": "Amount",
+        "action": "Action",
+        "details": "Details",
+        "received": "Received",
+        "preparing": "Preparing",
+        "onDelivery": "On Delivery",
+        "delivered": "Delivered",
+        "cancelled": "Cancelled",
+        "orderDetails": "Order Details",
+        "payment": "Payment",
+        "paid": "Paid",
+        "notPaid": "Not Paid",
+        "delivery": "Delivery",
+        "pickup": "Pickup",
+        "deliveryToHome": "Home Delivery",
+        "selfPickup": "Self Pickup",
+        "orderedAgo": "Ordered {time} ago",
+        "deliveryIn": "Delivery in {time}",
+        "pickupIn": "Pickup in {time}",
+        "address": "Address",
+        "phone": "Phone",
+        "orderNote": "Order Note",
+        "orderContent": "Order Content",
+        "extraMaterials": "Extras",
+        "productNote": "Note",
+        "minutes": "min",
+        "cancelOrder": "Cancel Order",
+        "cancelOrderConfirm": "Are you sure you want to cancel this order?",
+        "cancelOrderSuccess": "Order cancelled successfully",
+        "cancelOrderError": "Failed to cancel order",
+        "close": "Close",
+        "confirmCancel": "Cancel Order",
+        "noActiveOrders": "No Active Orders",
+        "noActiveOrdersDesc": "You don't have any active orders at the moment.",
+        "noOldOrders": "No Old Orders",
+        "noOldOrdersDesc": "You haven't completed any orders yet.",
+        "browseMenu": "Browse Menu",
+        "errorLoadingOrders": "Error loading orders",
+        "somethingWentWrong": "Something went wrong",
+        "viewDetails": "View Details",
+        "total": "Total",
+        "orderType": "Order Type",
+        "noActiveOrdersDescription": "You don't have any active orders at the moment.",
+        "noCompletedOrders": "No Completed Orders",
+        "noCompletedOrdersDescription": "You haven't completed any orders yet.",
+        "previous": "Previous",
+        "next": "Next"
+    },
+    "contactPage": {
+        "title": "Contact Us",
+        "subtitle": "We would love to hear from you! Whether you have a question, feedback, or just want to say hello, feel free to reach out using the form below.",
+        "formData": {
+            "userFirstName": "First Name",
+            "userLastName": "Last Name",
+            "userEmail": "Email",
+            "subject": "Subject",
+            "message": "Message",
+            "userPhone": "Phone Number",
+            "subjectPlaceholder": "e.g., Question about reservation",
+            "messagePlaceholder": "Write your message here..."
+        },
+        "submitButton": "Send Message",
+        "clearButton": "Clear Form",
+        "sending": "Sending...",
+        "success": "Success",
+        "successTitle": "Message Sent!",
+        "successMessage": "Your message has been sent successfully. Thank you for contacting us!",
+        "error": "Error",
+        "errorTitle": "Error",
+        "errorMessage": "There was an error sending your message. Please try again later.",
+        "confirmTitle": "Send Message",
+        "confirmQuestion": "Are you sure you want to send this message?",
+        "confirmButton": "Yes, Send",
+        "cancelButton": "Cancel",
+        "optional": "(Optional)",
+        "charactersRemaining": "{count} characters remaining",
+        "charactersMinimum": "Minimum {count} characters",
+        "infoSection": {
+            "title": "Get in Touch",
+            "description": "Have questions about our menu, reservations, or services? We're here to help!",
+            "responseTime": "We typically respond within 24 hours",
+            "alternativeContact": "You can also reach us at:",
+            "visitUs": "Visit Us",
+            "noEmail": "No email provided",
+            "noPhone": "No phone number provided"
+        },
+        "validation": {
+            "userEmail": {
+                "required": "Email is required",
+                "invalid": "Please enter a valid email address"
+            },
+            "subject": {
+                "required": "Subject is required",
+                "invalidLength": "Subject must be at least 10 characters long"
+            },
+            "message": {
+                "required": "Message is required",
+                "invalidLength": "Message must be at least 50 characters long"
+            },
+            "userFirstName": {
+                "invalid": "Please enter a valid first name (letters only, at least 2 characters)"
+            },
+            "userLastName": {
+                "invalid": "Please enter a valid last name (letters only, at least 2 characters)"
+            },
+            "userPhone": {
+                "invalid": "Please enter a valid phone number"
+            }
+        }
+    },
+    "ordersPage": {
+        "loadingError": "Error loading orders. Please try again later.",
+        "highLightSection": {
+            "noProductsFound": "No products found.",
+            "yourFavorites": "Your Favorites",
+            "recommendedForYou": "Recommended for You"
+        },
+        "productsSection": {
+            "loadingProducts": "Loading products...",
+            "noProductsFound": "No products found.",
+            "searchResults": "Search Results for \"{query}\"",
+            "yourFavorites": "Your Favorites",
+            "recommendedForYou": "Recommended for You"
+        },
+        "categories": "Categories"
+    },
+    "deliveryZone": {
+        "noAddressMessage": "To place an order, please add a delivery address first.",
+        "goToAddresses": "Go to Addresses",
+        "noDeliveryMessage": "Unfortunately, we cannot deliver to {address}.",
+        "evaluableZoneMessage": "For deliveries to {address}, please contact us by phone.",
+        "minOrderMessage": "A minimum order of CHF {minAmount} is required for {address}. You need CHF {amountNeeded} more.",
+        "modal": {
+            "title": "Delivery Zones & Prices",
+            "viewZones": "View delivery zones",
+            "freeDelivery": "Free delivery",
+            "contactRequired": "Contact required",
+            "minOrder": "Min. CHF {amount}",
+            "minimumOrder": "Minimum order",
+            "noZones": "No delivery zones available",
+            "close": "Close"
+        }
+    },
+    "publicMenu": {
+        "guest": "Guest",
+        "notLoggedIn": "Not logged in",
+        "orders": "Order Now",
+        "menu": "Menu Card",
+        "reservation": "Reservation",
+        "gallery": "Gallery",
+        "contact": "Contact",
+        "deliveryZones": "Delivery Zones",
+        "privacyPolicy": "Privacy Policy",
+        "language": "Language",
+        "loginOrRegister": "Login / Register",
+        "aboutUs": "About Us"
+    },
+    "messagesPage": {
+        "title": "My Messages",
+        "subtitle": "Communicate directly with our team",
+        "liveUpdates": "Live",
+        "loading": "Loading messages...",
+        "noMessages": "No Messages",
+        "noMessagesDesc": "You don't have any messages yet. Visit our contact page to write to us.",
+        "yourMessages": "Your Messages",
+        "selectMessage": "Select a Message",
+        "selectMessageDesc": "Select a message from the list to view the conversation",
+        "writeReply": "Write your reply...",
+        "send": "Send",
+        "cancel": "Cancel",
+        "save": "Save",
+        "edit": "Edit",
+        "delete": "Delete",
+        "edited": "edited",
+        "you": "You",
+        "admin": "Restaurant",
+        "confirmSend": "Send message?",
+        "confirmDeleteReply": "Delete reply?",
+        "confirmDeleteReplyDesc": "This action cannot be undone.",
+        "toast": {
+            "replySent": "Reply sent successfully",
+            "replyEdited": "Reply edited successfully",
+            "replyDeleted": "Reply deleted successfully",
+            "sendError": "Failed to send reply",
+            "editError": "Failed to edit reply",
+            "deleteError": "Failed to delete reply",
+            "newAdminReply": "New reply from restaurant received!"
+        }
+    },
+    "guestMessagesPage": {
+        "title": "Your Message",
+        "subtitle": "View the responses to your inquiry",
+        "loading": "Loading message...",
+        "noToken": "No Access Token",
+        "noTokenDesc": "You need a valid link from your email to view this page.",
+        "invalidToken": "Invalid Link",
+        "invalidTokenDesc": "This link is invalid or expired. Please check your email for the correct link.",
+        "writeReply": "Write your reply...",
+        "send": "Send",
+        "cancel": "Cancel",
+        "save": "Save",
+        "edit": "Edit",
+        "delete": "Delete",
+        "edited": "edited",
+        "you": "You",
+        "admin": "Restaurant",
+        "confirmSend": "Send message?",
+        "confirmDeleteReply": "Delete reply?",
+        "confirmDeleteReplyDesc": "This action cannot be undone.",
+        "pressEnterHint": "Press Enter to send or Shift+Enter for a new line",
+        "infoText": "Save this link to access your conversation later.",
+        "toast": {
+            "replySent": "Reply sent successfully",
+            "replyEdited": "Reply edited successfully",
+            "replyDeleted": "Reply deleted successfully",
+            "sendError": "Failed to send reply",
+            "editError": "Failed to edit reply",
+            "deleteError": "Failed to delete reply",
+            "newAdminReply": "New reply from restaurant received!"
+        }
+    },
+    "aboutUsPage": {
+        "hero": {
+            "title": "At Pinocchio, flavor begins with craftsmanship",
+            "description": "We blend traditional recipes with modern touches, preparing every dish with care and passion. In our warm atmosphere, we believe great food brings people together.",
+            "imageAlt": "Our team at work"
+        },
+        "discover": {
+            "title": "Discover Pinocchio's World",
+            "paragraph1": "At Pinocchio, flavor begins with fresh daily menus and the finest ingredients sourced from local producers. We blend the authentic spirit of Mediterranean cuisine with the artistic touch of our creative chefs.",
+            "paragraph2": "Our eye-catching presentations deliver a true taste experience, turning every meal into an unforgettable journey perfectly topped off with the aroma of freshly roasted coffee."
+        },
+        "team": {
+            "title": "Our Team",
+            "members": {
+                "evren": {
+                    "role": "Owner and Manager",
+                    "description": "Customer satisfaction is my top priority. I love my job."
+                },
+                "raffaele": {
+                    "role": "Head Chef",
+                    "description": "I stay creative when cooking. I want to pamper guests with culinary delights."
+                },
+                "denisa": {
+                    "role": "Service",
+                    "description": "My motto: be open and friendly with guests."
+                },
+                "aga": {
+                    "role": "Sous Chef",
+                    "description": "Coordination and timing are essential for optimal workflow. I like to keep an overview."
+                },
+                "aziz": {
+                    "role": "Pizzaiolo",
+                    "description": "With me, the pizza dough flies through the air. Then I top it with lots of love."
+                },
+                "elisabeth": {
+                    "role": "Service",
+                    "description": "I always have an open ear for the concerns and wishes of our guests."
+                },
+                "tolga": {
+                    "role": "Cook",
+                    "description": "I turned my hobby into my profession. Love goes through the stomach."
+                }
+            }
+        },
+        "testimonials": {
+            "title": "Our Guests Love Pinocchio",
+            "reviews": {
+                "review1": {
+                    "title": "Great Tip",
+                    "content": "We have been eating there regularly for several years. It is clean and cozy. The staff is very friendly and competent. Whether romantic as a couple or cozy with the whole family, Pinocchio is simply first class."
+                },
+                "review2": {
+                    "title": "Fabulous Food & Flawless Service",
+                    "content": "Great atmosphere. Friendly staff. Always good and varied food..."
+                },
+                "review3": {
+                    "title": "Another Great Experience",
+                    "content": "Excellent food and top service! Beautiful and inviting atmosphere. Home delivery is also super fast, the food arrives very hot and the quality is top notch! Highly recommended."
+                },
+                "review4": {
+                    "title": "Speechless",
+                    "content": "Here the customer is king!!! Very good Italian food, especially Filetto alla Mafiosa.. Amazing!!"
+                }
+            }
+        },
+        "cta": {
+            "title": "Ready for a fairytale flavor journey?",
+            "subtitle": "We are waiting for you at Pinocchio's warm table",
+            "button": "Reservation",
+            "openingHours": "Opening Hours",
+            "contact": "Contact",
+            "order": "Order"
+        }
+    },
+    "metadata": {
+        "home": {
+            "title": "Restaurant Pizzeria Pinocchio | Oberuzwil",
+            "description": "Welcome to Restaurant Pizzeria Pinocchio in Oberuzwil. Enjoy authentic Italian cuisine, fresh pizza and pasta in a cosy atmosphere."
+        },
+        "menu": {
+            "title": "Menu | Restaurant Pinocchio Oberuzwil",
+            "description": "Discover our menu with fresh pizza, homemade pasta and Mediterranean specialties at Restaurant Pinocchio Oberuzwil."
+        },
+        "gallery": {
+            "title": "Gallery | Restaurant Pinocchio Oberuzwil",
+            "description": "Impressions from Restaurant Pinocchio Oberuzwil – our dishes, our team and the cosy atmosphere in pictures."
+        },
+        "aboutUs": {
+            "title": "About Us | Restaurant Pinocchio Oberuzwil",
+            "description": "Learn more about Restaurant Pinocchio in Oberuzwil – our story, our team and our passion for Italian cuisine."
+        },
+        "contact": {
+            "title": "Contact | Restaurant Pinocchio Oberuzwil",
+            "description": "Contact Restaurant Pinocchio in Oberuzwil. Flawilerstrasse 12, 9242 Oberuzwil. Phone: +41 71 951 36 51."
+        },
+        "orders": {
+            "title": "Order Online | Restaurant Pinocchio Oberuzwil",
+            "description": "Order pizza, pasta and more online from Restaurant Pinocchio Oberuzwil. Freshly prepared and quickly delivered."
+        },
+        "reservation": {
+            "title": "Reserve a Table | Restaurant Pinocchio Oberuzwil",
+            "description": "Reserve a table at Restaurant Pinocchio Oberuzwil. Book online easily and enjoy an evening of Italian cuisine."
+        },
+        "privacyPolicy": {
+            "title": "Privacy Policy | Restaurant Pinocchio",
+            "description": "Privacy policy of Restaurant Pinocchio Oberuzwil. Information about the protection of your personal data."
+        }
+    },
+    "campaign": {
+        "popupTitle": "Current Offers",
+        "popupClose": "Close",
+        "discount": "Discount",
+        "originalPrice": "Original Price",
+        "campaignPrice": "Campaign Price",
+        "bundle": "Bundle",
+        "product": "Product",
+        "category": "Category",
+        "savings": "You save",
+        "addToCart": "Add to Cart",
+        "campaignProducts": "Offers",
+        "viewDetails": "View Details",
+        "bundleContains": "Contains",
+        "validUntil": "Valid until",
+        "items": "Items",
+        "off": "Off",
+        "addedToCart": "Campaign product added to cart!",
+        "removedFromCart": "Bundle removed from cart",
+        "addError": "Error adding to cart",
+        "loginRequired": "Please log in to add campaign products"
+    },
+    "reservationPage": {
+        "title": "Make a Reservation",
+        "description": "Reserve your table at Pinocchio now and look forward to delightful Italian moments. We can't wait to welcome you!",
+        "heroTitle": "Reservation"
+    },
+    "privacyPolicyPage": {
+        "title": "Privacy Policy",
+        "lastUpdateLabel": "Last updated",
+        "responsible": {
+            "title": "Responsible Party",
+            "description": "The responsible party within the meaning of data protection laws, in particular the EU General Data Protection Regulation (GDPR), is:"
+        },
+        "general": {
+            "title": "General Notice",
+            "p1": "Based on Article 13 of the Swiss Federal Constitution and the federal data protection regulations (Data Protection Act, DPA), every person has the right to protection of their privacy and protection against misuse of their personal data. The operators of these pages take the protection of your personal data very seriously. We treat your personal data confidentially and in accordance with the statutory data protection regulations and this privacy policy.",
+            "p2": "In cooperation with our hosting providers, we strive to protect the databases as well as possible against unauthorized access, loss, misuse or falsification.",
+            "noticeLabel": "Note",
+            "notice": "We point out that data transmission on the Internet (e.g. when communicating by e-mail) can have security vulnerabilities. Complete protection of data from access by third parties is not possible.",
+            "p3": "By using this website, you consent to the collection, processing and use of data as described below. This website can generally be visited without registration. Data such as pages accessed or names of files retrieved, date and time are stored on the server for statistical purposes, without this data being directly related to your person. Personal data, in particular name, address or e-mail address, are collected on a voluntary basis where possible. Without your consent, data will not be passed on to third parties."
+        },
+        "cookies": {
+            "title": "Privacy Policy for Cookies",
+            "p1": "This website uses cookies. These are small text files that make it possible to store specific, user-related information on the user's device while they are using the website. Cookies make it possible, in particular, to determine the frequency of use and number of users of the pages, to analyze behavior patterns in the use of the page, but also to make our offer more user-friendly. Cookies remain stored beyond the end of a browser session and can be recalled when the page is visited again. If you do not want this, you should set your Internet browser so that it refuses to accept cookies.",
+            "p2Start": "A general objection to the use of cookies used for online marketing purposes can be declared for a large number of services, especially in the case of tracking, via the US site",
+            "p2Middle": "or the EU site",
+            "p2End": "Furthermore, the storage of cookies can be achieved by disabling them in the browser settings. Please note that in this case you may not be able to use all the functions of this online offer."
+        },
+        "contactForm": {
+            "title": "Contact Form",
+            "text": "If you send us inquiries via the contact form, your details from the inquiry form, including the contact details you provided there, will be stored by us for the purpose of processing the inquiry and in case of follow-up questions. We do not pass on this data without your consent."
+        },
+        "spamMails": {
+            "title": "Objection to Advertising Mails",
+            "text": "The use of contact data published in the context of the imprint obligation for sending unsolicited advertising and information materials is hereby objected to. The operators of the pages expressly reserve the right to take legal action in the event of the unsolicited sending of advertising information, such as spam e-mails."
+        },
+        "thirdParty": {
+            "title": "Use of Third-Party Services",
+            "googleMaps": {
+                "title": "Use of Google Maps",
+                "p1": "This website uses the offering of Google Maps. This allows us to display interactive maps directly on the website and enables you to conveniently use the map function. When you visit the website, Google receives the information that you have accessed the relevant sub-page of our website. This occurs regardless of whether Google provides a user account through which you are logged in, or whether no user account exists.",
+                "p2": "If you are logged into Google, your data will be directly assigned to your account. If you do not want the association with your profile at Google, you must log out before activating the button. Google stores your data as user profiles and uses them for purposes of advertising, market research and/or demand-oriented design of its website. Such an evaluation takes place in particular (even for users who are not logged in) to provide demand-oriented advertising and to inform other users of the social network about your activities on our website.",
+                "p3Start": "You have the right to object to the formation of these user profiles, and you must contact Google to exercise this right. For more information on the purpose and scope of data collection and its processing by Google, please visit:",
+                "p3End": "."
+            },
+            "facebook": {
+                "title": "Privacy Policy for Facebook",
+                "textStart": "This website uses features of Facebook Inc., 1601 S. California Ave, Palo Alto, CA 94304, USA. When our pages with Facebook plug-ins are accessed, a connection is established between your browser and Facebook's servers. Data is already transmitted to Facebook in the process. If you have a Facebook account, this data may be linked to it. If you do not want this data to be associated with your Facebook account, please log out of Facebook before visiting our page. Interactions, in particular using a comment function or clicking a \"Like\" or \"Share\" button, are also passed on to Facebook. You can find out more at",
+                "textEnd": "."
+            },
+            "instagram": {
+                "title": "Privacy Policy for Instagram",
+                "textStart": "Functions of the Instagram service are integrated on our website. These functions are offered by Instagram Inc., 1601 Willow Road, Menlo Park, CA, 94025, USA. If you are logged into your Instagram account, you can link the content of our pages to your Instagram profile by clicking the Instagram button. This allows Instagram to associate visits to our pages with your user account. We point out that we as the provider of the pages are not aware of the content of the transmitted data and its use by Instagram. Further information can be found in Instagram's privacy policy:"
+            },
+            "adobeFonts": {
+                "title": "Use of Adobe Fonts",
+                "text": "We use Adobe Fonts for the visual design of our website. Adobe Fonts is a service of Adobe Systems Incorporated, 345 Park Avenue, San Jose, CA 95110-2704, USA (Adobe), which grants us access to a font library. To embed the fonts we use, your browser must connect to an Adobe server in the USA and download the font required for our website. Adobe thus receives the information that our website was accessed from your IP address. For more information about Adobe Fonts, please see Adobe's privacy notices, which you can access here: Adobe Fonts."
+            },
+            "youtube": {
+                "title": "Privacy Policy for YouTube",
+                "p1": "Functions of the \"YouTube\" service are integrated on this website. \"YouTube\" belongs to Google Ireland Limited, a company incorporated and operated under Irish law with its registered office at Gordon House, Barrow Street, Dublin 4, Ireland, which operates the services in the European Economic Area and Switzerland.",
+                "p2Start": "Your legal agreement with \"YouTube\" consists of the terms and conditions available at the following link:",
+                "p2End": ". These terms constitute a legally binding agreement between you and \"YouTube\" regarding the use of the services. Google's privacy policy explains how \"YouTube\" handles and protects your personal data when you use the service."
+            }
+        },
+        "onlineShop": {
+            "title": "Order Processing in the Online Shop with Customer Account",
+            "p1": "We process the data of our customers in accordance with the federal data protection regulations (Data Protection Act, DPA) and the EU GDPR, in the context of order processes in our online shop, to enable them to select and order the chosen products and services, as well as their payment and delivery or execution.",
+            "p2": "The data processed includes master data (stock data), communication data, contract data, payment data, and the persons affected by the processing include our customers, interested parties and other business partners. The processing is carried out for the purpose of providing contractual services in the context of operating an online shop, billing, delivery and customer services. We use session cookies, e.g. for storing the shopping cart contents, and permanent cookies, e.g. for storing the login status.",
+            "p3": "Processing is carried out on the basis of Art. 6 para. 1 lit. b (execution of order processes) and c (legally required archiving) GDPR. The information marked as required is necessary for the establishment and fulfillment of the contract. We only disclose data to third parties in the context of delivery, payment or within the scope of statutory permits and obligations. Data will only be processed in third countries if this is necessary for the fulfillment of the contract (e.g. at the customer's request for delivery or payment).",
+            "p4": "Users can optionally create a user account in which they can view their orders in particular. During registration, the required mandatory information is communicated to users. User accounts are not public and cannot be indexed by search engines such as Google. If users have terminated their user account, their data regarding the user account will be deleted, subject to its retention for commercial or tax law reasons in accordance with Art. 6 para. 1 lit. c GDPR. Information in the customer account remains until it is deleted, with subsequent archiving in case of a legal obligation. It is the responsibility of users to back up their data upon termination before the end of the contract.",
+            "p5": "During registration and renewed logins and use of our online services, we store the IP address and the time of the respective user action. Storage is based on our legitimate interests, as well as those of users, in protection against misuse and other unauthorized use. This data is generally not passed on to third parties, unless it is necessary to pursue our claims or there is a legal obligation to do so in accordance with Art. 6 para. 1 lit. c GDPR.",
+            "p6": "Deletion takes place after the expiry of statutory warranty and comparable obligations. The necessity of retaining the data is reviewed at irregular intervals. In the case of statutory archiving obligations, deletion takes place after their expiry."
+        },
+        "changes": {
+            "title": "Changes",
+            "text": "We may amend this privacy policy at any time without notice. The current version published on our website shall apply. Insofar as the privacy policy is part of an agreement with you, we will inform you of the change by e-mail or other appropriate means in the event of an update."
+        },
+        "questions": {
+            "title": "Questions to the Data Protection Officer",
+            "text": "If you have any questions about data protection, please send us an e-mail or contact the responsible person for data protection listed at the beginning of this privacy policy in our organization."
+        },
+        "footer": {
+            "cityDate": "Oberuzwil, 21.06.2021",
+            "source": "Source: SwissAnwalt"
+        }
+    }
+}

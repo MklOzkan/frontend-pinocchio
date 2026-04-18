@@ -1,0 +1,58 @@
+// Gallery Page Animations
+
+// Fade in animation
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+// Scroll down indicator animation
+@keyframes scrollDown {
+    0% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    50% {
+        opacity: 0.5;
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+}
+
+// Gallery specific animations (for backwards compatibility)
+@keyframes gallery-fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes gallery-shimmer {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+.gallery-card-animate {
+    opacity: 0;
+    animation: gallery-fadeSlideUp 0.5s ease-out forwards;
+}
+
+.gallery-shimmer {
+    animation: gallery-shimmer 1.5s infinite;
+}

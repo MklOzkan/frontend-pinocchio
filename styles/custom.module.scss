@@ -1,0 +1,13 @@
+.no-arrow {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: none;
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+}
+
+/* Edge / IE */
+.no-arrow::-ms-expand {
+  display: none;
+}

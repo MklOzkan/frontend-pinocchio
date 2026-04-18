@@ -1,0 +1,227 @@
+@use '@/styles/variables' as *;
+
+.header{
+  width: 100%;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 1000;
+
+  @media screen and (max-width: 1024px) {
+    height: 80px;
+  }
+  @media screen and (max-width: 768px) {
+  }
+  @media screen and (max-width: 567px) {
+    height: 140px;
+  }
+  @media screen and (max-width: 375px) {
+    height: 140px;
+  }
+}
+
+.container {
+  width: 80%;
+  height: 100%;
+  gap: 376px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  position: relative;
+
+  @media screen and (max-width: 1024px) {
+    width: 90%;
+    gap: 200px;
+  }
+  @media screen and (max-width: 768px) {
+    width: 100%;
+    gap: 100px;
+  }
+  @media screen and (max-width: 567px) {
+    flex-direction: column;
+    padding-bottom: 20px;
+    width: 100%;
+    gap: 50px;
+  }
+  @media screen and (max-width: 375px) {
+    flex-direction: column;
+    padding-bottom: 20px;
+    width: 100%;
+    gap: 20px;
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+
+  @media screen and (max-width: 1024px) {
+    width: 200px; // Adjust the width for smaller screens
+    
+  }
+  @media screen and (max-width: 768px) {
+    width: 240px; // Adjust the width for mobile screens
+    
+  }
+  @media screen and (max-width: 567px) {
+    width: 150px; // Adjust the width for very small screens
+    justify-content: center;
+  }
+  @media screen and (max-width: 375px) {
+    width: 140px; // Adjust the width for very small screens
+    justify-content: center;
+  }
+
+}
+
+.navbar{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+
+  @media screen and (max-width: 1200px) {
+    width: 80%;
+    height: 100%;
+    
+  }
+
+  @media screen and (max-width: 1024px) {
+    width: 80%;
+    height: 100%;
+  }
+
+  @media screen and (max-width: 768px) {
+    width: 100%;
+    height: 100%;
+  }
+
+  @media screen and (max-width: 567px) {
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    gap: 1rem;
+  }
+  @media screen and (max-width: 375px) {
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+  }
+
+}
+
+.searchContainer {
+  width: 100%;
+  max-width: 600px; // Adjust the max-width as needed
+  height: 3rem; 
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid gray;
+  border-radius: 50px;
+}
+
+
+
+.navbar_menu {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  li {
+    border-radius: 100%;
+  }
+}
+
+.navbarButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4rem; // 48px (w-12)
+  height: 4rem; // 48px (h-12)
+  border-radius: 9999px; // rounded-full
+  border: 1px solid #d1d5db; // border-gray-300
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); // shadow-sm
+  background-color: #ffffff; // bg-white
+  font-size: 0.875rem; // text-sm
+  font-weight: 500; // font-medium
+  color: #374151; // text-gray-700
+  transition: background-color 0.2s ease-in-out; // smooth transition
+  cursor: pointer;
+
+  &:hover {
+    background-color: #f9fafb; // hover:bg-gray-50
+  }
+
+  &:focus {
+    outline: none; // focus:outline-none
+    box-shadow: 
+      0 0 0 2px #ffffff, // ring-offset-2
+      0 0 0 4px #6366f1; // focus:ring-2 focus:ring-indigo-500
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .flagIcon {
+    font-size: 1.125rem; // text-lg
+  }
+
+  @media screen and (max-width: 1200px) {
+    width: 3rem; // Adjust width for smaller screens
+    height: 3rem; // Adjust height for smaller screens
+    
+  }
+
+  @media screen and (max-width: 1024px) {
+    width: 3rem; // Adjust width for smaller screens
+    height: 3rem; // Adjust height for smaller screens
+    
+  }
+
+  @media screen and (max-width: 768px) {
+    width: 2.5rem; // Adjust width for mobile screens
+    height: 2.5rem; // Adjust height for mobile screens
+    
+  }
+
+  @media screen and (max-width: 567px) {
+    width: 2rem; // Adjust width for very small screens
+    height: 2rem; // Adjust height for very small screens
+  }
+}
+
+.login_logout{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  @media screen and (max-width: 1024px) {
+    width: 80%;
+    height: 100%;
+  }
+
+  @media screen and (max-width: 768px) {
+    width: 100%;
+    height: 100%;
+  }
+
+  @media screen and (max-width: 567px) {
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    gap: 1rem;
+  }
+}

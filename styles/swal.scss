@@ -1,0 +1,163 @@
+/* SweetAlert2 Custom Styles */
+
+/* Main popup styling */
+.swal-popup {
+    border-radius: 12px !important;
+    padding: 2rem !important;
+    font-family: inherit !important;
+}
+
+.swal-title {
+    font-size: 1.5rem !important;
+    font-weight: 600 !important;
+    margin-bottom: 1rem !important;
+}
+
+.swal-content {
+    font-size: 1rem !important;
+    color: #6b7280 !important;
+}
+
+/* Button styling */
+.swal-confirm-btn {
+    background-color: #3b82f6 !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 12px 24px !important;
+    font-weight: 500 !important;
+    font-size: 0.875rem !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+.swal-confirm-btn:hover {
+    background-color: #2563eb !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3) !important;
+}
+
+.swal-cancel-btn {
+    background-color: #6b7280 !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 12px 24px !important;
+    font-weight: 500 !important;
+    font-size: 0.875rem !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    margin-right: 12px !important;
+}
+
+.swal-cancel-btn:hover {
+    background-color: #4b5563 !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(107, 114, 128, 0.3) !important;
+}
+
+.swal-delete-btn {
+    background-color: #dc2626 !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 12px 24px !important;
+    font-weight: 500 !important;
+    font-size: 0.875rem !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+.swal-delete-btn:hover {
+    background-color: #b91c1c !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3) !important;
+}
+
+.swal-error-btn {
+    background-color: #dc2626 !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 12px 24px !important;
+    font-weight: 500 !important;
+    font-size: 0.875rem !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+.swal-error-btn:hover {
+    background-color: #b91c1c !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3) !important;
+}
+
+/* Toast styling */
+.swal-toast-popup {
+    border-radius: 8px !important;
+    padding: 1rem !important;
+    font-size: 0.875rem !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Icon customization */
+.swal2-icon.swal2-success {
+    border-color: #10b981 !important;
+    color: #10b981 !important;
+}
+
+.swal2-icon.swal2-error {
+    border-color: #dc2626 !important;
+    color: #dc2626 !important;
+}
+
+.swal2-icon.swal2-warning {
+    border-color: #f59e0b !important;
+    color: #f59e0b !important;
+}
+
+.swal2-icon.swal2-info {
+    border-color: #3b82f6 !important;
+    color: #3b82f6 !important;
+}
+
+.swal2-icon.swal2-question {
+    border-color: #8b5cf6 !important;
+    color: #8b5cf6 !important;
+}
+
+/* Progress bar styling */
+.swal2-timer-progress-bar {
+    background-color: #3b82f6 !important;
+}
+
+/* Container styling */
+.swal-container {
+    z-index: 9999 !important;
+}
+
+/* Input styling */
+.swal2-input, .swal2-textarea {
+    border: 1px solid #d1d5db !important;
+    border-radius: 8px !important;
+    padding: 12px !important;
+    font-size: 1rem !important;
+    transition: border-color 0.2s ease !important;
+}
+
+.swal2-input:focus, .swal2-textarea:focus {
+    border-color: #3b82f6 !important;
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+/* Loading spinner */
+.swal2-loader {
+    border-color: #3b82f6 !important;
+    border-top-color: transparent !important;
+}
+
+/* Backdrop */
+.swal2-backdrop-show {
+    background-color: rgba(0, 0, 0, 0.5) !important;
+}
