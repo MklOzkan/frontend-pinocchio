@@ -15,6 +15,7 @@ type MenuUpdateType =
     | 'restaurant-settings'
     | 'active-served-zones'
     | 'payment-methods'
+    | 'advertisements'
     | 'all';
 
 interface MenuUpdatePayload {
@@ -135,6 +136,12 @@ export const useMenuSync = () => {
                     });
                     break;
 
+                case 'advertisements':
+                    queryClient.invalidateQueries({
+                        queryKey: ['advertisements']
+                    });
+                    break;
+
                 case 'all':
                     // Tüm menu cache'ini temizle
                     queryClient.invalidateQueries({ queryKey: ['products'] });
@@ -152,6 +159,9 @@ export const useMenuSync = () => {
                     });
                     queryClient.invalidateQueries({
                         queryKey: ['payment-methods']
+                    });
+                    queryClient.invalidateQueries({
+                        queryKey: ['advertisements']
                     });
                     break;
 

@@ -367,7 +367,7 @@
                 "required": "Il cognome è richiesto"
             },
             "phone": {
-                "format": "Il numero di telefono deve essere di 10 cifre"
+                "format": "Inserisci un numero di telefono valido"
             },
             "email": {
                 "invalid": "Indirizzo email non valido",
@@ -690,7 +690,18 @@
         "processingOrder": "Elaborazione del tuo ordine...",
         "orderPlaced": "Ordine effettuato con successo!",
         "orderPlaceError": "Impossibile effettuare l'ordine. Riprova.",
-        "pleaseSelectPaymentMethodToProceed": "Per favore seleziona un metodo di pagamento per procedere."
+        "pleaseSelectPaymentMethodToProceed": "Per favore seleziona un metodo di pagamento per procedere.",
+        "pleaseCompleteContactToProceed": "Completa i tuoi dati di contatto per continuare.",
+        "contactRequiredTitle": "Completa i tuoi dati di contatto prima del checkout",
+        "contactRequiredDescription": "Prima di completare il tuo ordine abbiamo bisogno del tuo nome, cognome e di un numero di telefono raggiungibile.",
+        "contactRequiredHint": "Il modulo usa +41 come predefinito. Se hai un numero estero, seleziona prima il prefisso corretto. Puoi anche correggere qui i tuoi dati del nome se Google li ha compilati in modo incompleto.",
+        "firstNameRequired": "Inserisci il tuo nome.",
+        "lastNameRequired": "Inserisci il tuo cognome.",
+        "phoneInvalid": "Inserisci un numero di telefono valido.",
+        "contactSaving": "Salvataggio dei dati di contatto...",
+        "contactUpdateError": "Non è stato possibile salvare i dati di contatto. Riprova.",
+        "contactUpdateRetry": "I tuoi dati di contatto non sono ancora completi. Controllali e riprova.",
+        "backToOrder": "Torna all'ordine"
     },
     "DeliveryTimePicker": {
         "notice": "Avviso",
@@ -706,6 +717,7 @@
         "timeSaveError": "Impossibile salvare il tempo di consegna. Riprova.",
         "invalidDate": "Data non valida selezionata. Si prega di scegliere una data valida.",
         "invalidTime": "Ora non valida selezionata. Si prega di scegliere un'ora valida.",
+        "break": "Pausa",
         "openingHours": "Orari di Apertura:",
         "tuesdaySunday": "Martedì - Domenica, 23:00 - 23:00"
     },
@@ -1394,7 +1406,22 @@
     "reservationPage": {
         "title": "Effettua una Prenotazione",
         "description": "Prenotate ora il vostro tavolo al Pinocchio e godetevi deliziosi momenti italiani. Non vediamo l'ora di darvi il benvenuto!",
-        "heroTitle": "Prenotazione"
+        "heroTitle": "Prenotazione",
+        "selectedDateWeeklyClosed": "Le prenotazioni non sono disponibili di {day}.",
+        "selectedDateSpecialClosed": "Le prenotazioni non sono disponibili in questa data{reasonSuffix}.",
+        "selectedTimeSpecialClosed": "Questa data è parzialmente chiusa tra le {startTime} e le {endTime}{reasonSuffix}. Scegliete un altro orario.",
+        "selectedTimeOutsideHours": "Le prenotazioni sono disponibili solo tra le {openingTime} e le {closingTime}.",
+        "breakHoursNotice": "Orario di pausa: {hours}. Le prenotazioni restano comunque disponibili in questa fascia.",
+        "hoursModalButton": "Mostra orari di apertura e festività",
+        "hoursModalTitle": "Orari di apertura e festività",
+        "hoursModalWeeklyHours": "Orari settimanali",
+        "hoursModalBreakHours": "Orario di pausa",
+        "hoursModalWeeklyClosedDay": "Giorno di chiusura settimanale",
+        "hoursModalSpecialClosedDates": "Date di chiusura speciali",
+        "hoursModalNoSpecialClosedDates": "Al momento non sono previste date di chiusura speciali.",
+        "hoursModalFullDay": "Chiuso tutto il giorno",
+        "hoursModalClosedBetween": "Chiuso dalle {startTime} alle {endTime}",
+        "hoursModalClose": "Chiudi"
     },
     "privacyPolicyPage": {
         "title": "Informativa sulla Privacy",
@@ -1476,5 +1503,9 @@
             "cityDate": "Oberuzwil, 21.06.2021",
             "source": "Fonte: SwissAnwalt"
         }
+    },
+    "advertisement": {
+        "close": "Chiudi",
+        "makeReservation": "Prenota un tavolo"
     }
 }

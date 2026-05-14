@@ -306,7 +306,7 @@
                 "required": "Nachname ist erforderlich"
             },
             "phone": {
-                "format": "Telefonnummer muss 10 Ziffern haben"
+                "format": "Bitte geben Sie eine gültige Telefonnummer ein"
             },
             "email": {
                 "invalid": "Ungültige E-Mail-Adresse",
@@ -628,7 +628,18 @@
         "processingOrder": "Ihre Bestellung wird bearbeitet...",
         "orderPlaced": "Bestellung erfolgreich aufgegeben!",
         "orderPlaceError": "Fehler beim Aufgeben der Bestellung. Bitte versuchen Sie es erneut.",
-        "pleaseSelectPaymentMethodToProceed": "Bitte wählen Sie eine Zahlungsmethode, um fortzufahren."
+        "pleaseSelectPaymentMethodToProceed": "Bitte wählen Sie eine Zahlungsmethode, um fortzufahren.",
+        "pleaseCompleteContactToProceed": "Bitte vervollständigen Sie Ihre Kontaktdaten, um fortzufahren.",
+        "contactRequiredTitle": "Kontaktdaten vor dem Bestellen vervollständigen",
+        "contactRequiredDescription": "Bevor Sie Ihre Bestellung abschließen können, benötigen wir Ihren Vornamen, Nachnamen und eine erreichbare Telefonnummer.",
+        "contactRequiredHint": "Standardmäßig ist +41 vorausgewählt. Wenn Sie eine ausländische Nummer haben, wählen Sie bitte den passenden Ländercode aus. Sie können hier auch Ihren Namen korrigieren, falls Google ihn unvollständig übernommen hat.",
+        "firstNameRequired": "Bitte geben Sie Ihren Vornamen ein.",
+        "lastNameRequired": "Bitte geben Sie Ihren Nachnamen ein.",
+        "phoneInvalid": "Bitte geben Sie eine gültige Telefonnummer ein.",
+        "contactSaving": "Kontaktdaten werden gespeichert...",
+        "contactUpdateError": "Kontaktdaten konnten nicht gespeichert werden. Bitte versuchen Sie es erneut.",
+        "contactUpdateRetry": "Ihre Kontaktdaten sind noch nicht vollständig gespeichert. Bitte prüfen Sie die Angaben und versuchen Sie es erneut.",
+        "backToOrder": "Zurück zur Bestellung"
     },
     "DeliveryTimePicker": {
         "notice": "Hinweis",
@@ -644,6 +655,7 @@
         "timeSaveError": "Fehler beim Speichern der Lieferzeit. Bitte versuchen Sie es erneut.",
         "invalidDate": "Ungültiges Datum ausgewählt. Bitte wählen Sie ein gültiges Datum.",
         "invalidTime": "Ungültige Uhrzeit ausgewählt. Bitte wählen Sie eine gültige Uhrzeit.",
+        "break": "Pause",
         "openingHours": "Öffnungszeiten:",
         "tuesdaySunday": "Dienstag - Sonntag, 11:00 - 23:00"
     },
@@ -1332,7 +1344,22 @@
     "reservationPage": {
         "title": "Reservierung vornehmen",
         "description": "Reservieren Sie jetzt Ihren Tisch im Pinocchio und freuen Sie sich auf genüssliche italienische Momente. Wir können es kaum erwarten, Sie bei uns willkommen zu heißen!",
-        "heroTitle": "Reservation"
+        "heroTitle": "Reservation",
+        "selectedDateWeeklyClosed": "An {day} sind keine Reservierungen verfügbar.",
+        "selectedDateSpecialClosed": "An diesem Datum sind keine Reservierungen verfügbar{reasonSuffix}.",
+        "selectedTimeSpecialClosed": "Dieses Datum ist zwischen {startTime} und {endTime}{reasonSuffix} teilweise geschlossen. Bitte wählen Sie eine andere Uhrzeit.",
+        "selectedTimeOutsideHours": "Reservierungen sind nur zwischen {openingTime} und {closingTime} möglich.",
+        "breakHoursNotice": "Pausenzeit: {hours}. Reservierungen bleiben in diesem Zeitraum weiterhin möglich.",
+        "hoursModalButton": "Öffnungszeiten & Feiertage anzeigen",
+        "hoursModalTitle": "Öffnungszeiten & Feiertage",
+        "hoursModalWeeklyHours": "Wöchentliche Öffnungszeiten",
+        "hoursModalBreakHours": "Pausenzeit",
+        "hoursModalWeeklyClosedDay": "Wöchentlicher Ruhetag",
+        "hoursModalSpecialClosedDates": "Besondere Schließtage",
+        "hoursModalNoSpecialClosedDates": "Aktuell sind keine besonderen Schließtage geplant.",
+        "hoursModalFullDay": "Ganztägig geschlossen",
+        "hoursModalClosedBetween": "Geschlossen von {startTime} bis {endTime}",
+        "hoursModalClose": "Schließen"
     },
     "privacyPolicyPage": {
         "title": "Datenschutzerklärung",
@@ -1414,5 +1441,9 @@
             "cityDate": "Oberuzwil, 21.06.2021",
             "source": "Quelle: SwissAnwalt"
         }
+    },
+    "advertisement": {
+        "close": "Schließen",
+        "makeReservation": "Reservierung vornehmen"
     }
 }

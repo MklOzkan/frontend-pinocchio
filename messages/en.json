@@ -368,7 +368,7 @@
                 "required": "Last name is required"
             },
             "phone": {
-                "format": "Phone number must be 10 digits"
+                "format": "Please enter a valid phone number"
             },
             "email": {
                 "invalid": "Invalid email address",
@@ -691,7 +691,18 @@
         "processingOrder": "Processing your order...",
         "orderPlaced": "Order placed successfully!",
         "orderPlaceError": "Failed to place order. Please try again.",
-        "pleaseSelectPaymentMethodToProceed": "Please select a payment method to proceed."
+        "pleaseSelectPaymentMethodToProceed": "Please select a payment method to proceed.",
+        "pleaseCompleteContactToProceed": "Please complete your contact details to continue.",
+        "contactRequiredTitle": "Complete your contact details before checkout",
+        "contactRequiredDescription": "We need your first name, last name and a reachable phone number before your order can be completed.",
+        "contactRequiredHint": "The form defaults to +41. If you are using a foreign number, choose the matching country code first. You can also fix your name details here if Google sign-in filled them incorrectly.",
+        "firstNameRequired": "Please enter your first name.",
+        "lastNameRequired": "Please enter your last name.",
+        "phoneInvalid": "Please enter a valid phone number.",
+        "contactSaving": "Saving contact details...",
+        "contactUpdateError": "We could not save your contact details. Please try again.",
+        "contactUpdateRetry": "Your contact details are still incomplete. Please review them and try again.",
+        "backToOrder": "Back to Order"
     },
     "DeliveryTimePicker": {
         "notice": "Notice",
@@ -707,6 +718,7 @@
         "timeSaveError": "Failed to save delivery time. Please try again.",
         "invalidDate": "Invalid date selected. Please choose a valid date.",
         "invalidTime": "Invalid time selected. Please choose a valid time.",
+        "break": "Break",
         "openingHours": "Opening Times:",
         "tuesdaySunday": "Tuesday - Sunday, 11:00 PM - 11:00 PM"
     },
@@ -1395,7 +1407,22 @@
     "reservationPage": {
         "title": "Make a Reservation",
         "description": "Reserve your table at Pinocchio now and look forward to delightful Italian moments. We can't wait to welcome you!",
-        "heroTitle": "Reservation"
+        "heroTitle": "Reservation",
+        "selectedDateWeeklyClosed": "Reservations are not available on {day}.",
+        "selectedDateSpecialClosed": "Reservations are not available on this date{reasonSuffix}.",
+        "selectedTimeSpecialClosed": "This date is partially closed between {startTime} and {endTime}{reasonSuffix}. Please choose another time.",
+        "selectedTimeOutsideHours": "Reservations are only available between {openingTime} and {closingTime}.",
+        "breakHoursNotice": "Break hours: {hours}. Reservations remain available during this time.",
+        "hoursModalButton": "View opening hours & holidays",
+        "hoursModalTitle": "Opening hours & holidays",
+        "hoursModalWeeklyHours": "Weekly opening hours",
+        "hoursModalBreakHours": "Break hours",
+        "hoursModalWeeklyClosedDay": "Weekly closed day",
+        "hoursModalSpecialClosedDates": "Special closed dates",
+        "hoursModalNoSpecialClosedDates": "There are currently no special closed dates planned.",
+        "hoursModalFullDay": "Full day closed",
+        "hoursModalClosedBetween": "Closed from {startTime} to {endTime}",
+        "hoursModalClose": "Close"
     },
     "privacyPolicyPage": {
         "title": "Privacy Policy",
@@ -1477,5 +1504,9 @@
             "cityDate": "Oberuzwil, 21.06.2021",
             "source": "Source: SwissAnwalt"
         }
+    },
+    "advertisement": {
+        "close": "Close",
+        "makeReservation": "Make a Reservation"
     }
 }

@@ -22,7 +22,7 @@ import {
     Users,
     MessageSquare
 } from 'lucide-react';
-import TimeSelection from '@/component/ui/TimeSelection';
+import ReservationTimeSelection from '@/component/ui/ReservationTimeSelection';
 import { editReservationSchema } from '@/utils/validations/reservation-schemas';
 import { useClosedDate } from '@/contexts/ClosedDateContext';
 import { ClosedNotificationType } from '@/types/settings-types';
@@ -664,7 +664,7 @@ export default function EditReservationPage() {
                                 </Form>
 
                                 {/* Time Selection Modal */}
-                                <TimeSelection
+                                <ReservationTimeSelection
                                     isOpen={showTimeSelection}
                                     onClose={() => setShowTimeSelection(false)}
                                     onSelectTime={handleTimeSelect}

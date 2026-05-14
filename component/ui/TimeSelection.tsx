@@ -14,7 +14,6 @@ interface TimeSelectionProps {
     selectedTime?: string;
 }
 
-// Generate time slots from opening/closing/break times with given interval
 function generateTimeSlots(
     openingTime: string,
     closingTime: string,
@@ -32,21 +31,28 @@ function generateTimeSlots(
     let breakStartMinutes = 0;
     let breakEndMinutes = 0;
     if (hasBreakTime && breakStartTime && breakEndTime) {
-        const [bsH, bsM] = breakStartTime.split(':').map(Number);
-        const [beH, beM] = breakEndTime.split(':').map(Number);
-        breakStartMinutes = bsH * 60 + bsM;
-        breakEndMinutes = beH * 60 + beM;
+        const [breakStartHour, breakStartMinute] = breakStartTime
+            .split(':')
+            .map(Number);
+        const [breakEndHour, breakEndMinute] = breakEndTime
+            .split(':')
+            .map(Number);
+        breakStartMinutes = breakStartHour * 60 + breakStartMinute;
+        breakEndMinutes = breakEndHour * 60 + breakEndMinute;
     }
 
-    for (let m = openMinutes; m <= closeMinutes; m += interval) {
-        const h = Math.floor(m / 60);
-        const min = m % 60;
-        const timeStr = `${String(h).padStart(2, '0')}:${String(min).padStart(2, '0')}`;
-
-        // Check if in break time
-        const inBreak = hasBreakTime && breakStartTime && breakEndTime
-            ? m >= breakStartMinutes && m < breakEndMinutes
-            : false;
+    for (
+        let minutes = openMinutes;
+        minutes <= closeMinutes;
+        minutes += interval
+    ) {
+        const hours = Math.floor(minutes / 60);
+        const remainder = minutes % 60;
+        const timeStr = `${String(hours).padStart(2, '0')}:${String(remainder).padStart(2, '0')}`;
+        const inBreak =
+            hasBreakTime && breakStartTime && breakEndTime
+                ? minutes >= breakStartMinutes && minutes < breakEndMinutes
+                : false;
 
         slots.push({
             value: timeStr,
@@ -71,7 +77,6 @@ export default function TimeSelection({
     const [timeSlots, setTimeSlots] = useState<TimeSlot[]>([]);
     const [isLoading, setIsLoading] = useState(true);
 
-    // Generate time slots from DB settings
     useEffect(() => {
         if (selectedDate && isOpen && settings) {
             setIsLoading(true);
@@ -86,7 +91,7 @@ export default function TimeSelection({
             setTimeSlots(slots);
             setIsLoading(false);
         }
-    }, [selectedDate, isOpen, settings]);
+    }, [isOpen, selectedDate, settings]);
 
     const handleTimeSelect = (time: string) => {
         onSelectTime(time);
@@ -134,7 +139,6 @@ export default function TimeSelection({
                     </button>
                 </div>
 
-                {/* Content */}
                 <div className="p-6 overflow-y-auto max-h-[60vh]">
                     {isLoading && (
                         <div className="flex items-center justify-center py-8">

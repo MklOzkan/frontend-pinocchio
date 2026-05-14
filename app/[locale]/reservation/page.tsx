@@ -18,10 +18,11 @@ import { UserResponse } from '@/types/user-types';
 import { usersService } from '@/services/usersService';
 import { useRestaurantInfo } from '@/hooks/useRestaurantInfo';
 import { uploadService } from '@/services/uploadService';
-import TimeSelection from '@/component/ui/TimeSelection';
+import ReservationTimeSelection from '@/component/ui/ReservationTimeSelection';
 import LoginQuestion from '@/component/greeting-components/sidebars/LoginQuestion';
 import TimesSidebar from '@/component/greeting-components/sidebars/TimesSidebar';
 import MenuInGreeting from '@/component/greeting-components/sidebars/MenuInGreeting';
+import ReservationHoursModal from '@/component/order-components/ReservationHoursModal';
 import { Header } from '@/component/layout-components/public-layout-component/Header';
 import { MobilHeader } from '@/component/layout-components/public-layout-component/MobilHeader';
 import { Footer } from '@/component/layout-components/public-layout-component/Footer';
@@ -30,15 +31,19 @@ import UserMenu from '@/component/layout-components/public-layout-component/user
 import PublicSidebar from '@/component/layout-components/public-layout-component/PublicSidebar';
 import { useCart } from '@/contexts/CartContext';
 import { useClosedDate } from '@/contexts/ClosedDateContext';
-import { ClosedNotificationType } from '@/types/settings-types';
+import { DAY_NAMES } from '@/types/settings-types';
 import pizzaImage from '@/public/assets/images/restaurant-photo.jpeg';
 import greetingLogo from '@/public/assets/images/b_logo.png';
 import { useAppAuth } from '@/hooks/useAppAuth';
+import {
+    getReservationDateAvailability,
+    getReservationTimeAvailability
+} from '@/utils/reservation-availability';
 
 export default function ReservationPage() {
     const t = useTranslations();
     const rt = useTranslations('reservationPage');
-    const ct = useTranslations('closedNotification');
+    const dayT = useTranslations('timeSidebar.days');
     const locale = useLocale();
     const router = useRouter();
     const { info } = useRestaurantInfo();
@@ -47,11 +52,15 @@ export default function ReservationPage() {
     const { width, height } = useScreenSize({ mobile: 768 });
     const { createReservation, isCreating, isCreateError, createError } =
         useReservation();
-    const { closedStatus } = useClosedDate();
+    const {
+        settings,
+        closedDates,
+        isLoading: isAvailabilityLoading
+    } = useClosedDate();
 
     const { cart, cartResponse } = useCart();
     const [showTimeSelection, setShowTimeSelection] = useState(false);
-    const [selectedDate, setSelectedDate] = useState('');
+    const [showHoursModal, setShowHoursModal] = useState(false);
     const [isLoginModalOpen, setIsLoginModalOpen] = useState(false);
     const [isLocationOpen, setLocationOpen] = useState(false);
     const [isUserMenuOpen, setUserMenuOpen] = useState(false);
@@ -101,37 +110,62 @@ export default function ReservationPage() {
         enabled: !!userId && isAuthenticated
     });
 
-    const getMessage = () => {
-        switch (closedStatus.type) {
-            case ClosedNotificationType.WEEKLY_CLOSED:
-                const dayName = closedStatus.reason
-                    ? t(closedStatus.reason)
-                    : '';
-                return ct('weeklyClosedMessage', { day: dayName });
-            case ClosedNotificationType.SPECIAL_CLOSED:
-                return ct('specialClosedMessage', {
-                    reason: closedStatus.reason || t('specialEvent')
-                });
-            case ClosedNotificationType.BREAK_TIME:
-                return ct('breakTimeMessage', {
-                    time: closedStatus.nextOpenTime || closedStatus.reason || ''
-                });
-            case ClosedNotificationType.OUTSIDE_HOURS:
-                if (closedStatus.canReserve) {
-                    return ct('outsideHoursCanReserveMessage', {
-                        hours: closedStatus.reason || ''
-                    });
-                }
-                return ct('outsideHoursMessage', {
-                    hours: closedStatus.reason || ''
-                });
-            case ClosedNotificationType.ORDER_CUTOFF:
-                return ct('orderCutoffMessage', {
-                    time: closedStatus.reason || ''
-                });
-            default:
-                return ct('closedMessage');
+    const getReasonSuffix = (reason?: string) => {
+        return reason ? `: ${reason}` : '';
+    };
+
+    const getSelectionMessage = (
+        selectedDateValue: string,
+        selectedDateAvailability: ReturnType<
+            typeof getReservationDateAvailability
+        >,
+        selectedTimeAvailability: ReturnType<
+            typeof getReservationTimeAvailability
+        >
+    ) => {
+        if (!selectedDateValue || !settings) {
+            return null;
         }
+
+        if (
+            selectedDateAvailability.reason === 'weekly_closed' &&
+            settings.weeklyClosedDay !== undefined
+        ) {
+            return rt('selectedDateWeeklyClosed', {
+                day: dayT(DAY_NAMES[settings.weeklyClosedDay])
+            });
+        }
+
+        if (selectedDateAvailability.fullDayClosure) {
+            return rt('selectedDateSpecialClosed', {
+                reasonSuffix: getReasonSuffix(
+                    selectedDateAvailability.fullDayClosure.reason
+                )
+            });
+        }
+
+        if (
+            selectedTimeAvailability.reason === 'special_closed' &&
+            selectedTimeAvailability.matchingClosure?.startTime &&
+            selectedTimeAvailability.matchingClosure?.endTime
+        ) {
+            return rt('selectedTimeSpecialClosed', {
+                startTime: selectedTimeAvailability.matchingClosure.startTime,
+                endTime: selectedTimeAvailability.matchingClosure.endTime,
+                reasonSuffix: getReasonSuffix(
+                    selectedTimeAvailability.matchingClosure.reason
+                )
+            });
+        }
+
+        if (selectedTimeAvailability.reason === 'outside_hours') {
+            return rt('selectedTimeOutsideHours', {
+                openingTime: settings.openingTime,
+                closingTime: settings.closingTime
+            });
+        }
+
+        return null;
     };
 
     const getTomorrowDate = () => {
@@ -168,7 +202,6 @@ export default function ReservationPage() {
             };
             createReservation({ reservationData, locale });
             resetForm();
-            setSelectedDate('');
         } catch (error) {
             console.error('Reservation submission error:', error);
         }
@@ -320,12 +353,6 @@ export default function ReservationPage() {
                 </div>
 
                 <div className="flex-1 px-6 md:px-12 lg:px-16 xl:px-20 py-10 pt-28 lg:pt-10">
-                    {closedStatus && !closedStatus.canReserve && (
-                        <div className="text-center w-full bg-red-500 text-white p-2 rounded mb-6">
-                            {getMessage()}
-                        </div>
-                    )}
-
                     {/* Title */}
                     <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-burnt-umber mb-4">
                         {rt('title')}
@@ -362,6 +389,33 @@ export default function ReservationPage() {
                         enableReinitialize
                     >
                         {({ values, setFieldValue }) => {
+                            const selectedDateAvailability =
+                                getReservationDateAvailability(
+                                    values.date,
+                                    settings,
+                                    closedDates
+                                );
+                            const selectedTimeAvailability =
+                                getReservationTimeAvailability(
+                                    values.date,
+                                    values.time,
+                                    settings,
+                                    closedDates
+                                );
+                            const selectionMessage = getSelectionMessage(
+                                values.date,
+                                selectedDateAvailability,
+                                selectedTimeAvailability
+                            );
+                            const isTimeSelectionDisabled =
+                                !values.date ||
+                                isAvailabilityLoading ||
+                                selectedDateAvailability.isBlocked;
+                            const isReservationBlocked =
+                                isAvailabilityLoading ||
+                                selectedDateAvailability.isBlocked ||
+                                selectedTimeAvailability.isBlocked;
+
                             const handleTimeSelect = (time: string) => {
                                 setFieldValue('time', time);
                                 setShowTimeSelection(false);
@@ -446,9 +500,6 @@ export default function ReservationPage() {
                                                             'date',
                                                             e.target.value
                                                         );
-                                                        setSelectedDate(
-                                                            e.target.value
-                                                        );
                                                         setFieldValue(
                                                             'time',
                                                             ''
@@ -465,14 +516,16 @@ export default function ReservationPage() {
                                                 <button
                                                     type="button"
                                                     onClick={() =>
-                                                        values.date &&
+                                                        !isTimeSelectionDisabled &&
                                                         setShowTimeSelection(
                                                             true
                                                         )
                                                     }
-                                                    disabled={!values.date}
+                                                    disabled={
+                                                        isTimeSelectionDisabled
+                                                    }
                                                     className={`${inputClass} text-left ${
-                                                        !values.date
+                                                        isTimeSelectionDisabled
                                                             ? 'bg-gray-100 cursor-not-allowed !text-gray-400'
                                                             : 'bg-white hover:bg-gray-50'
                                                     } ${!values.time ? 'text-gray-400' : 'text-gray-800'}`}
@@ -486,6 +539,25 @@ export default function ReservationPage() {
                                                     className="text-red-500 text-sm mt-1"
                                                 />
                                             </div>
+                                        </div>
+
+                                        <div className="flex flex-col gap-3 rounded-xl border border-gray-200 bg-gray-50 px-4 py-4">
+                                            <button
+                                                type="button"
+                                                onClick={() =>
+                                                    setShowHoursModal(true)
+                                                }
+                                                className="flex items-center justify-center gap-2 text-sm font-semibold text-burnt-umber transition-colors hover:text-burnt-umber-hover"
+                                            >
+                                                <MdOutlineAccessTime className="h-5 w-5" />
+                                                {rt('hoursModalButton')}
+                                            </button>
+
+                                            {selectionMessage && (
+                                                <div className="rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
+                                                    {selectionMessage}
+                                                </div>
+                                            )}
                                         </div>
 
                                         {/* Guests and Special Requests */}
@@ -572,8 +644,7 @@ export default function ReservationPage() {
                                                 type="submit"
                                                 disabled={
                                                     isCreating ||
-                                                    closedStatus?.canReserve ===
-                                                        false
+                                                    isReservationBlocked
                                                 }
                                                 className="w-full md:w-auto bg-burnt-umber text-white py-3 px-10 rounded-lg font-semibold text-lg hover:bg-burnt-umber-hover focus:outline-none focus:ring-4 focus:ring-burnt-umber/30 disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-300"
                                             >
@@ -584,14 +655,21 @@ export default function ReservationPage() {
                                         </div>
                                     </Form>
 
-                                    <TimeSelection
+                                    <ReservationTimeSelection
                                         isOpen={showTimeSelection}
                                         onClose={() =>
                                             setShowTimeSelection(false)
                                         }
                                         onSelectTime={handleTimeSelect}
-                                        selectedDate={selectedDate}
+                                        selectedDate={values.date}
                                         selectedTime={values.time}
+                                    />
+
+                                    <ReservationHoursModal
+                                        isOpen={showHoursModal}
+                                        onClose={() => setShowHoursModal(false)}
+                                        settings={settings}
+                                        closedDates={closedDates}
                                     />
                                 </>
                             );

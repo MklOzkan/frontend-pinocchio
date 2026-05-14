@@ -17,6 +17,7 @@ import { ClosedDateProvider } from '@/contexts/ClosedDateContext';
 import ClosedDateNotification from '@/component/ui/ClosedDateNotification';
 import { useMenuSync } from '@/hooks/useMenuSync';
 import { useCacheValidator } from '@/hooks/useCacheValidator';
+import AdvertisementOverlay from '@/component/ui/AdvertisementOverlay';
 import { usePathname } from 'next/navigation';
 import { clearAuthExpired, subscribeToAuthExpired } from '@/lib/auth-expired';
 import {
@@ -133,6 +134,7 @@ export function Providers({ children }: Props) {
                                 <CartProvider>
                                     <MobileCartProvider>
                                         <ClosedDateNotification />
+                                        <AdvertisementOverlay />
                                         {children}
                                         <CookieBanner />
                                         <CookieSettings />

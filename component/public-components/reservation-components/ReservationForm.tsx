@@ -7,7 +7,7 @@ import { useReservation } from '@/hooks/useReservation';
 import { UserResponse } from '@/types/user-types';
 import { reservationSchema } from '@/utils/validations/reservation-schemas';
 import { ReservationFormData } from '@/types/reservation-types';
-import TimeSelection from '@/component/ui/TimeSelection';
+import ReservationTimeSelection from '@/component/ui/ReservationTimeSelection';
 import RestaurantMap from '@/component/ui/RestaurantMap';
 import Image from 'next/image';
 import pizzaImage from '/public/assets/images/pizza-img.jpg';
@@ -492,7 +492,7 @@ export default function ReservationForm({ userProfile }: ReservationFormProps) {
                                                 </Form>
 
                                                 {/* Time Selection Modal */}
-                                                <TimeSelection
+                                                <ReservationTimeSelection
                                                     isOpen={showTimeSelection}
                                                     onClose={() =>
                                                         setShowTimeSelection(
